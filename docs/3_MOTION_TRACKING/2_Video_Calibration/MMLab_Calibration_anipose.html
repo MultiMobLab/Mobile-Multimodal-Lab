@@ -20,6 +20,41 @@ ul.task-list li input[type="checkbox"] {
   margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
   vertical-align: middle;
 }
+/* CSS for syntax highlighting */
+html { -webkit-text-size-adjust: 100%; }
+pre > code.sourceCode { white-space: pre; position: relative; }
+pre > code.sourceCode > span { display: inline-block; line-height: 1.25; }
+pre > code.sourceCode > span:empty { height: 1.2em; }
+.sourceCode { overflow: visible; }
+code.sourceCode > span { color: inherit; text-decoration: inherit; }
+div.sourceCode { margin: 1em 0; }
+pre.sourceCode { margin: 0; }
+@media screen {
+div.sourceCode { overflow: auto; }
+}
+@media print {
+pre > code.sourceCode { white-space: pre-wrap; }
+pre > code.sourceCode > span { text-indent: -5em; padding-left: 5em; }
+}
+pre.numberSource code
+  { counter-reset: source-line 0; }
+pre.numberSource code > span
+  { position: relative; left: -4em; counter-increment: source-line; }
+pre.numberSource code > span > a:first-child::before
+  { content: counter(source-line);
+    position: relative; left: -1em; text-align: right; vertical-align: baseline;
+    border: none; display: inline-block;
+    -webkit-touch-callout: none; -webkit-user-select: none;
+    -khtml-user-select: none; -moz-user-select: none;
+    -ms-user-select: none; user-select: none;
+    padding: 0 4px; width: 4em;
+  }
+pre.numberSource { margin-left: 3em;  padding-left: 4px; }
+div.sourceCode
+  {   }
+@media screen {
+pre > code.sourceCode > span > a:first-child::before { text-decoration: underline; }
+}
 </style>
 
 
@@ -112,7 +147,7 @@ ul.task-list li input[type="checkbox"] {
       <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
         <i class="bi bi-layout-text-sidebar-reverse"></i>
       </button>
-        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item">MMLab: Calibration with Anipose</li></ol></nav>
+        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../../Tutorial/Method-overview.html">Methods</a></li><li class="breadcrumb-item"><a href="../../3_MOTION_TRACKING/2_Video_Calibration/MMLab_Calibration_anipose.html">Script: Anipose Calibration</a></li></ol></nav>
         <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
         </a>
       <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
@@ -141,13 +176,13 @@ ul.task-list li input[type="checkbox"] {
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../../Tutorial/Introduction.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">I. Introduction</span></a>
+ <span class="menu-text">Introduction</span></a>
   </div>
 </li>
         <li class="sidebar-item sidebar-item-section">
       <div class="sidebar-item-container"> 
             <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true">
- <span class="menu-text">II. Methods</span></a>
+ <span class="menu-text">Methods</span></a>
           <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true" aria-label="Toggle section">
             <i class="bi bi-chevron-right ms-2"></i>
           </a> 
@@ -174,33 +209,69 @@ ul.task-list li input[type="checkbox"] {
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../../Tutorial/Method-preprocessing.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Processing</span></a>
+ <span class="menu-text">Tutorial: Pre-Processing</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../2_PREPROCESSING/1_XDF_PROCESSING/MML_XDF_Preprocessing.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Script: XDF Pre-Processing</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../2_PREPROCESSING/2_AudioVideo_Sync/MML_VideoAudio_Sync.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Script: Audio-Video Pre-processing</span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../../Tutorial/Method-processing.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Motion tracking</span></a>
+ <span class="menu-text">Tutorial: Signal Processing</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../3_MOTION_TRACKING/1_Video_Segmentation/MML_Video_Split.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Script: Video Splitting</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../3_MOTION_TRACKING/2_Video_Calibration/MMLab_Calibration_anipose.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text">Script: Anipose Calibration</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../4a_PROCESSED/Script_FILTERING/MML_Multimodal_Filtering.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Script: Signal Filtering</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../Tutorial/Analyses.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Tutorial: Analyses</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../4b_SynchronyAnalyses/MML_Mutual_Information_Analyses.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Script: Mutual Information Analyses</span></a>
   </div>
 </li>
       </ul>
   </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../../Tutorial/Analysis.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">III. Analysis</span></a>
-  </div>
-</li>
-        <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
   <a href="../../Tutorial/Results.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">IV. Results</span></a>
+ <span class="menu-text">Results</span></a>
   </div>
 </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../../Tutorial/Discussion.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">V. Conclusions</span></a>
+ <span class="menu-text">Conclusions</span></a>
   </div>
 </li>
     </ul>
@@ -225,7 +296,7 @@ ul.task-list li input[type="checkbox"] {
 <!-- main -->
 <main class="content" id="quarto-document-content">
 
-<header id="title-block-header" class="quarto-title-block default">
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../../Tutorial/Method-overview.html">Methods</a></li><li class="breadcrumb-item"><a href="../../3_MOTION_TRACKING/2_Video_Calibration/MMLab_Calibration_anipose.html">Script: Anipose Calibration</a></li></ol></nav>
 <div class="quarto-title">
 <h1 class="title">MMLab: Calibration with Anipose</h1>
 </div>
@@ -297,12 +368,31 @@ ul.task-list li input[type="checkbox"] {
 <section id="importing-necessary-packages" class="level2" data-number="1">
 <h2 data-number="1" class="anchored" data-anchor-id="importing-necessary-packages"><span class="header-section-number">1</span> 0. Importing Necessary Packages</h2>
 <div id="1807dfd0-e50b-4f9c-a024-b33b11546402" class="cell" data-execution_count="5">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb1"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> os                                <span class="co"># Importing the os module which provides functions for interacting with the operating system</span></span>
+<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> glob                              <span class="co"># Importing glob module for finding files and directories matching a specified pattern</span></span>
+<span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> cv2                               <span class="co"># Importing OpenCV library for computer vision tasks like image and video processing</span></span>
+<span id="cb1-4"><a href="#cb1-4" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> aniposelib                        <span class="co"># Importing aniposelib for multi-camera calibration and 3D reconstruction tasks</span></span>
+<span id="cb1-5"><a href="#cb1-5" aria-hidden="true" tabindex="-1"></a><span class="im">from</span> aniposelib.boards <span class="im">import</span> CharucoBoard, Checkerboard  <span class="co"># Importing specific board types for camera calibration from aniposelib</span></span>
+<span id="cb1-6"><a href="#cb1-6" aria-hidden="true" tabindex="-1"></a><span class="im">from</span> aniposelib.cameras <span class="im">import</span> Camera, CameraGroup        <span class="co"># Importing Camera and CameraGroup classes for handling multiple camera setups in aniposelib</span></span>
+<span id="cb1-7"><a href="#cb1-7" aria-hidden="true" tabindex="-1"></a><span class="im">from</span> aniposelib.utils <span class="im">import</span> load_pose2d_fnames           <span class="co"># Importing utility function for loading 2D pose filenames from aniposelib</span></span>
+<span id="cb1-8"><a href="#cb1-8" aria-hidden="true" tabindex="-1"></a><span class="co"># import table                             # Importing the table module, likely used for handling data in tabular format (usage context-dependent)</span></span>
+<span id="cb1-9"><a href="#cb1-9" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-10"><a href="#cb1-10" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-11"><a href="#cb1-11" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="st">"Everything was imported succesfully"</span>) <span class="co">#as terminal</span></span>
+<span id="cb1-12"><a href="#cb1-12" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-13"><a href="#cb1-13" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-14"><a href="#cb1-14" aria-hidden="true" tabindex="-1"></a><span class="co">## Check whether python 3.9 is necessary or the most recent version is also fine</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-stdout">
 <pre><code>Everything was imported succesfully</code></pre>
 </div>
 </div>
 <p>We use the following charucoboard, which when printed on a A1, gives the below dimensions you need to set for your anipose settings. <img src="MMLab_Calibration_anipose_files/figure-html/5664b9e7-a4ca-4d5c-89fe-b9a8dee88d82-1-df76522f-3e16-45df-8628-fd1d9ce60c64.png" class="img-fluid" alt="Charuco_7x5.png"></p>
 <div id="90f55a8b-0e9b-450f-8326-849d4c8999d0" class="cell" data-execution_count="12">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb3"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a><span class="co">## Here is an example of the videos used for calibration</span></span>
+<span id="cb3-2"><a href="#cb3-2" aria-hidden="true" tabindex="-1"></a><span class="im">from</span> IPython.display <span class="im">import</span> Video</span>
+<span id="cb3-3"><a href="#cb3-3" aria-hidden="true" tabindex="-1"></a>video_path <span class="op">=</span> <span class="vs">r"C:</span><span class="er">\</span><span class="vs">Users</span><span class="ch">\a</span><span class="vs">hmar</span><span class="er">\</span><span class="vs">OneDrive</span><span class="dv">\D</span><span class="vs">ocuments</span><span class="dv">\G</span><span class="vs">itHub</span><span class="dv">\M</span><span class="vs">obile-Multimodal-Lab</span><span class="ch">\2</span><span class="vs">_PREPROCESSING</span><span class="ch">\2</span><span class="vs">_MOTION_TRACKING</span><span class="ch">\2</span><span class="vs">_Video Calibration</span><span class="er">\</span><span class="vs">calibration_videos</span><span class="er">\</span><span class="vs">charuco_calibration_oneover250s_high_quality_2024-04-23_output_compr - Trim_cam1</span><span class="dv">.</span><span class="vs">avi"</span></span>
+<span id="cb3-4"><a href="#cb3-4" aria-hidden="true" tabindex="-1"></a><span class="co"># Display the video</span></span>
+<span id="cb3-5"><a href="#cb3-5" aria-hidden="true" tabindex="-1"></a>Video(video_path)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-display" data-execution_count="12">
 <video src="C:\Users\ahmar\OneDrive\Documents\GitHub\Mobile-Multimodal-Lab\2_PREPROCESSING\2_MOTION_TRACKING\2_Video Calibration\calibration_videos\charuco_calibration_oneover250s_high_quality_2024-04-23_output_compr - Trim_cam1.avi" controls="">
       Your browser does not support the <code>video</code> element.
@@ -313,12 +403,38 @@ ul.task-list li input[type="checkbox"] {
 <section id="defyining-relevant-directories-variables-functions" class="level2" data-number="2">
 <h2 data-number="2" class="anchored" data-anchor-id="defyining-relevant-directories-variables-functions"><span class="header-section-number">2</span> 1. Defyining relevant Directories, Variables &amp; Functions</h2>
 <div id="efc4d42a-1bd6-4653-ad02-490d97a25ef1" class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb4"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a><span class="co"># ---------- DIRECTORIES --------------------------</span></span>
+<span id="cb4-2"><a href="#cb4-2" aria-hidden="true" tabindex="-1"></a>input_folder  <span class="op">=</span> <span class="st">'./calibration_videos_split/test/'</span>   <span class="co"># input folder with the raw video files to calibrate (relative path) </span></span>
+<span id="cb4-3"><a href="#cb4-3" aria-hidden="true" tabindex="-1"></a>output_folder <span class="op">=</span> <span class="st">'./calibration_results/P2/'</span>  <span class="co"># output folder to store the TOML results (relative path) </span></span>
+<span id="cb4-4"><a href="#cb4-4" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb4-5"><a href="#cb4-5" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="st">"Input folder ="</span>, os.path.abspath(input_folder))</span>
+<span id="cb4-6"><a href="#cb4-6" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="st">"Output folder ="</span>, os.path.abspath(output_folder))</span>
+<span id="cb4-7"><a href="#cb4-7" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb4-8"><a href="#cb4-8" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb4-9"><a href="#cb4-9" aria-hidden="true" tabindex="-1"></a><span class="co"># ---------- VARIABLES -------------------------</span></span>
+<span id="cb4-10"><a href="#cb4-10" aria-hidden="true" tabindex="-1"></a><span class="co"># Videos Requirements</span></span>
+<span id="cb4-11"><a href="#cb4-11" aria-hidden="true" tabindex="-1"></a>video_extension <span class="op">=</span> <span class="st">'.avi'</span>      <span class="co"># Video format extension avi. Change as needed (e.g., .mp4)</span></span>
+<span id="cb4-12"><a href="#cb4-12" aria-hidden="true" tabindex="-1"></a>num_videos      <span class="op">=</span> <span class="dv">3</span>           <span class="co"># We are working with 3 complementary videos (1 original video split in 3 from the 3 camera angles) </span></span>
+<span id="cb4-13"><a href="#cb4-13" aria-hidden="true" tabindex="-1"></a>board_type      <span class="op">=</span> <span class="st">"charuco"</span>   <span class="co"># Change accordingly (e.g., to Checker)</span></span>
+<span id="cb4-14"><a href="#cb4-14" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb4-15"><a href="#cb4-15" aria-hidden="true" tabindex="-1"></a><span class="co">#Cameras</span></span>
+<span id="cb4-16"><a href="#cb4-16" aria-hidden="true" tabindex="-1"></a>camera_names   <span class="op">=</span> [<span class="st">'cam1'</span>, <span class="st">'cam2'</span>, <span class="st">'cam3'</span>]   <span class="co"># name of each camera view, consistent with video file names!!</span></span>
+<span id="cb4-17"><a href="#cb4-17" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb4-18"><a href="#cb4-18" aria-hidden="true" tabindex="-1"></a><span class="co"># &lt;chunk: calib-board&gt;</span></span>
+<span id="cb4-19"><a href="#cb4-19" aria-hidden="true" tabindex="-1"></a><span class="co">#Board. IMPORTANT TO HAVE THE RIGHT SETTINGS - OTHERWISE THE CALIBRATION WILL NOT WORK</span></span>
+<span id="cb4-20"><a href="#cb4-20" aria-hidden="true" tabindex="-1"></a>board <span class="op">=</span> CharucoBoard(<span class="dv">7</span>, <span class="dv">5</span>,                   <span class="co">#  because we had 7 squares in the vertical direction and 5 squares in the borizontal direction.</span></span>
+<span id="cb4-21"><a href="#cb4-21" aria-hidden="true" tabindex="-1"></a>                     square_length<span class="op">=</span><span class="dv">108</span>,      <span class="co">#  dimensions of each square on the board is 108 mm</span></span>
+<span id="cb4-22"><a href="#cb4-22" aria-hidden="true" tabindex="-1"></a>                     marker_length<span class="op">=</span><span class="dv">85</span>,       <span class="co">#  dimensions of each marker within each square is 85 mm</span></span>
+<span id="cb4-23"><a href="#cb4-23" aria-hidden="true" tabindex="-1"></a>                     marker_bits<span class="op">=</span><span class="dv">4</span>,          <span class="co">#  each marker consists of 4x4 bits (default)   !!! WRITE IN INSTRUCTIONS. </span></span>
+<span id="cb4-24"><a href="#cb4-24" aria-hidden="true" tabindex="-1"></a>                     dict_size<span class="op">=</span><span class="dv">50</span>)           <span class="co">#  50 types of markers in the marker dictionary (default).</span></span>
+<span id="cb4-25"><a href="#cb4-25" aria-hidden="true" tabindex="-1"></a><span class="co"># &lt;/chunk&gt;</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-stdout">
 <pre><code>Input folder = e:\research_flesh\GtSTcollab\calibration_videos_split\test
 Output folder = e:\research_flesh\GtSTcollab\calibration_results\P2</code></pre>
 </div>
 </div>
 <div id="b0732055" class="cell" data-execution_count="9">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb6"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb6-1"><a href="#cb6-1" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(video_files)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-stdout">
 <pre><code>[]</code></pre>
 </div>
@@ -327,6 +443,39 @@ Output folder = e:\research_flesh\GtSTcollab\calibration_results\P2</code></pre>
 <section id="calibrating-videos-using-anipose-in-loop" class="level2" data-number="3">
 <h2 data-number="3" class="anchored" data-anchor-id="calibrating-videos-using-anipose-in-loop"><span class="header-section-number">3</span> 2. Calibrating Videos using Anipose (in Loop)</h2>
 <div id="ffb5b546-89b7-4471-a28f-3fd2a562aab8" class="cell" data-execution_count="27">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb8"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb8-1"><a href="#cb8-1" aria-hidden="true" tabindex="-1"></a>video_files <span class="op">=</span> [ ]                                     <span class="co"># Initialize an empty list to store paths of video files</span></span>
+<span id="cb8-2"><a href="#cb8-2" aria-hidden="true" tabindex="-1"></a><span class="cf">for</span> root, dirs, videos <span class="kw">in</span> os.walk(os.path.abspath(input_folder)):      <span class="co"># 1st loop iterating over the results returned by os.walk(). Traverse through the directory and its subdirectories to find video files</span></span>
+<span id="cb8-3"><a href="#cb8-3" aria-hidden="true" tabindex="-1"></a>    </span>
+<span id="cb8-4"><a href="#cb8-4" aria-hidden="true" tabindex="-1"></a>    <span class="cf">for</span> video <span class="kw">in</span> videos:                              <span class="co"># 2nd loop iterating through each file in the current directory  </span></span>
+<span id="cb8-5"><a href="#cb8-5" aria-hidden="true" tabindex="-1"></a>        </span>
+<span id="cb8-6"><a href="#cb8-6" aria-hidden="true" tabindex="-1"></a>        <span class="cf">if</span> <span class="bu">len</span>(videos)<span class="op">==</span> num_videos <span class="kw">and</span> video.endswith(video_extension) <span class="kw">and</span> board_type <span class="kw">in</span> video: <span class="co"># checking that (1) there are exactly 3 videos in the folder, (2) each video has the specified video_extension (e.g., '.avi') and (3) they video files names contain right word of the board (e.g., charuco)</span></span>
+<span id="cb8-7"><a href="#cb8-7" aria-hidden="true" tabindex="-1"></a>            video_files.append([os.path.join(root, video).replace(<span class="st">"/"</span>, <span class="st">"</span><span class="ch">\\</span><span class="st">"</span>)])                   <span class="co"># Append the file path using double backslashes and wrap each path in a list</span></span>
+<span id="cb8-8"><a href="#cb8-8" aria-hidden="true" tabindex="-1"></a>            </span>
+<span id="cb8-9"><a href="#cb8-9" aria-hidden="true" tabindex="-1"></a>        <span class="cf">else</span>: </span>
+<span id="cb8-10"><a href="#cb8-10" aria-hidden="true" tabindex="-1"></a>            <span class="bu">print</span>(<span class="st">"ERROR: You subfolder "</span> <span class="op">+</span> <span class="bu">str</span>(root) <span class="op">+</span> <span class="st">" does not have the specified requirements of num_videos: "</span> <span class="op">+</span><span class="bu">str</span>(num_videos) <span class="op">+</span> <span class="st">" video_extension: "</span> <span class="op">+</span> <span class="bu">str</span>(video_extension) <span class="op">+</span> <span class="st">" and board_type: "</span> <span class="op">+</span> <span class="bu">str</span>(board_type))</span>
+<span id="cb8-11"><a href="#cb8-11" aria-hidden="true" tabindex="-1"></a>            <span class="cf">break</span></span>
+<span id="cb8-12"><a href="#cb8-12" aria-hidden="true" tabindex="-1"></a>            </span>
+<span id="cb8-13"><a href="#cb8-13" aria-hidden="true" tabindex="-1"></a>    <span class="bu">print</span>(<span class="st">'Anipose will calibrate the following videos:  '</span> <span class="op">+</span> <span class="bu">str</span>(video_files))</span>
+<span id="cb8-14"><a href="#cb8-14" aria-hidden="true" tabindex="-1"></a>    <span class="bu">print</span>() <span class="co">#empty line for space</span></span>
+<span id="cb8-15"><a href="#cb8-15" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb8-16"><a href="#cb8-16" aria-hidden="true" tabindex="-1"></a>    <span class="co"># &lt;chunk: calib-anipose-run&gt;</span></span>
+<span id="cb8-17"><a href="#cb8-17" aria-hidden="true" tabindex="-1"></a>    <span class="co">#-------- Calibration --------</span></span>
+<span id="cb8-18"><a href="#cb8-18" aria-hidden="true" tabindex="-1"></a>    cgroup <span class="op">=</span> CameraGroup.from_names(camera_names)    <span class="co"># cgroup is an object used to refer to all of the cameras as a single unit. </span></span>
+<span id="cb8-19"><a href="#cb8-19" aria-hidden="true" tabindex="-1"></a>    </span>
+<span id="cb8-20"><a href="#cb8-20" aria-hidden="true" tabindex="-1"></a>    cgroup.calibrate_videos(video_files, board)      <span class="co"># Calibration of videos in video_files, using the board speicification</span></span>
+<span id="cb8-21"><a href="#cb8-21" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb8-22"><a href="#cb8-22" aria-hidden="true" tabindex="-1"></a>    <span class="co"># Saving</span></span>
+<span id="cb8-23"><a href="#cb8-23" aria-hidden="true" tabindex="-1"></a>    output_name <span class="op">=</span> <span class="bu">str</span>(num_videos) <span class="op">+</span> <span class="st">'vid_'</span> <span class="op">+</span> video.split(<span class="st">'output_compr'</span>)[<span class="dv">0</span>] <span class="op">+</span> <span class="st">'_calibration_anipose.toml'</span> <span class="co">#Creating the name of output_file with numvid_name video before word "output_compr"_calibration_anipose</span></span>
+<span id="cb8-24"><a href="#cb8-24" aria-hidden="true" tabindex="-1"></a>    <span class="bu">print</span>() </span>
+<span id="cb8-25"><a href="#cb8-25" aria-hidden="true" tabindex="-1"></a>    <span class="bu">print</span>(<span class="st">"Saving "</span> <span class="op">+</span> output_name)</span>
+<span id="cb8-26"><a href="#cb8-26" aria-hidden="true" tabindex="-1"></a>    cgroup.dump(output_folder <span class="op">+</span> output_name)  <span class="co">#Saving calibration results </span></span>
+<span id="cb8-27"><a href="#cb8-27" aria-hidden="true" tabindex="-1"></a>    <span class="co"># &lt;/chunk&gt;</span></span>
+<span id="cb8-28"><a href="#cb8-28" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb8-29"><a href="#cb8-29" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="st">"Calibration Finished. You can now look into your folder: "</span> <span class="op">+</span> <span class="bu">str</span>(output_folder ))</span>
+<span id="cb8-30"><a href="#cb8-30" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb8-31"><a href="#cb8-31" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb8-32"><a href="#cb8-32" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb8-33"><a href="#cb8-33" aria-hidden="true" tabindex="-1"></a><span class="co">## SAVE THE OUTPUT OF THE CALIBRATION AS A TEXT FILE (SO WE SAVE THE ERROR)</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-stdout">
 <pre><code>Anipose will calibrate the following videos:  [['f:\\Mobile-Multimodal-Lab\\2_PREPROCESSING\\3_MOTION_TRACKING\\2_Video_Calibration\\calibration_videos_split\\test\\charuco_calibration_oneover250s_high_quality_2024-04-23_output_compr - Trim_cam1.avi'], ['f:\\Mobile-Multimodal-Lab\\2_PREPROCESSING\\3_MOTION_TRACKING\\2_Video_Calibration\\calibration_videos_split\\test\\charuco_calibration_oneover250s_high_quality_2024-04-23_output_compr - Trim_cam2.avi'], ['f:\\Mobile-Multimodal-Lab\\2_PREPROCESSING\\3_MOTION_TRACKING\\2_Video_Calibration\\calibration_videos_split\\test\\charuco_calibration_oneover250s_high_quality_2024-04-23_output_compr - Trim_cam3.avi']]
 
@@ -375,6 +524,7 @@ File <span class="ansi-green-fg ansi-bold">~\AppData\Roaming\Python\Python311\si
 </div>
 </div>
 <div id="bd8109a3-d20b-49b8-9d21-7a169dc01e70" class="cell" data-execution_count="15">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb13"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb13-1"><a href="#cb13-1" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="bu">len</span>(videos))</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-stdout">
 <pre><code>3</code></pre>
 </div>

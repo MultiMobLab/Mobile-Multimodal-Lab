@@ -16,6 +16,10 @@ author:
       - name: Leibniz-Centre for General Linguistics (ZAS)
       - name: Donders Institute for Brain, Cognition, and Behaviour, Radboud University
       - name: Georg-August-Universität Göttingen
+
+format:
+  html:
+    number-sections: false
 ---
 
 ## About project

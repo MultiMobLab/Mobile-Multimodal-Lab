@@ -2,6 +2,10 @@ project:
   type: website
   output-dir: docs
 
+filters:
+  - include-code-files
+  - chunk-include.lua
+
 website:
   title: "Mobile Multimodal Lab" 
   sidebar:
@@ -10,10 +14,11 @@ website:
     contents:
       - text: "Home"
         href: index.qmd
-      - text: "I. Introduction"
+
+      - text: "Introduction"
         href: Tutorial/Introduction.qmd
 
-      - section: "II. Methods"
+      - section: "Methods"
         contents:
           - text: "Overview"
             href: Tutorial/Method-overview.qmd
@@ -21,16 +26,27 @@ website:
             href: Tutorial/Method-experiment.qmd 
           - text: "Lab Setup"
             href: Tutorial/Method-labsetup.qmd
-          - text: "Processing"
+          - text: "Tutorial: Pre-Processing"
             href: Tutorial/Method-preprocessing.qmd
-          - text: "Motion tracking"
+          - text: "Script: XDF Pre-Processing"
+            href: 2_PREPROCESSING/1_XDF_PROCESSING/MML_XDF_Preprocessing.ipynb
+          - text: "Script: Audio-Video Pre-processing"
+            href: 2_PREPROCESSING/2_AudioVideo_Sync/MML_VideoAudio_Sync.ipynb
+          - text: "Tutorial: Signal Processing"
             href: Tutorial/Method-processing.qmd
-
-      - text: "III. Analysis"
-        href: Tutorial/Analysis.qmd
-      - text: "IV. Results"
+          - text: "Script: Video Splitting"
+            href: 3_MOTION_TRACKING/1_Video_Segmentation/MML_Video_Split.ipynb
+          - text: "Script: Anipose Calibration"
+            href: 3_MOTION_TRACKING/2_Video_Calibration/MMLab_Calibration_anipose.ipynb
+          - text: "Script: Signal Filtering"
+            href: 4a_PROCESSED/Script_FILTERING/MML_Multimodal_Filtering.ipynb
+          - text: "Tutorial: Analyses"
+            href: Tutorial/Analyses.qmd
+          - text: "Script: Mutual Information Analyses"
+            href: 4b_SynchronyAnalyses/MML_Mutual_Information_Analyses.ipynb
+      - text: "Results"
         href: Tutorial/Results.qmd
-      - text: "V. Conclusions"
+      - text: "Conclusions"
         href: Tutorial/Discussion.qmd
 
   navbar:
@@ -58,21 +74,21 @@ website:
 #       - name: Donders Institute for Brain, Cognition, and Behaviour, Radboud University
 #       - name: Georg-August-Universität Göttingen
 
-# Default format: HTML tutorial (full code + all sections)
 format:
   html:
     theme: lux
     highlight-style: github
     css: styles.css
     toc: true
+    toc-depth: 3
     number-sections: true
-    code-fold: true          # code visible but collapsible by default
+    code-fold: false          # code visible but collapsible by default
     code-tools: true         # copy button, show/hide all
     code-link: true
 
 # Default execution: run and show code in HTML
 execute:
-  echo: false
+  echo: true
   eval: false
   warning: false
   message: false

@@ -1,3 +1,12 @@
+---
+format:
+  html:
+    number-sections: true
+    number-offset: 2
+    toc: true
+    toc-depth: 3
+---
+
 # Multimodal Signal Processing {#sec-process}
 Once all the data streams have been preprocessed and converted into workable formats (@sec-preproc), the next step consists in extracting and processing the relevant signals from each multimodal time series to then perform the relevant statistical analyses. Here we provide a detailed overview of the steps employed to process multimodal signals. We divided this section into two:  **(-@sec-process-mt)** motion tracking - including **(-@sec-process-mt-choose)** details about software, **(-@sec-process-mt-prep)** video preparation, **(-@sec-process-mt-calib)** camera calibration, and **(-@sec-process-mt-mt)** 2D and 3D motion tracking - and **(-@sec-process-other)** other signal extraction and filtering - namely **(-@sec-process-other-audio)** amplitude envelopes from audio, **(-@sec-process-other-ecg)** heart rate from ECG, muscle activation envelopes (bicep and triceps) from EMGs, and **(-@sec-process-other-resp)** respiratory waveforms from respiration. A final section **(-@sec-process-merging)** describes the process of merging all the signals together in preparation for further analyses (@sec-analysis).
 
@@ -18,10 +27,19 @@ FreeMoCap expects each camera view to be provided as a separate, time-aligned vi
 
 ::: {.content-visible when-format="html"}
 
-[Quarto Link with Script and Explanation  MML_Video_Split.ipynb]
+::: {.callout-note collapse="false" appearance="simple" icon="false"}
+## Script for Video splitting
+
+[View on GitHub](https://github.com/MultiMobLab/Mobile-Multimodal-Lab/blob/main/3_MOTION_TRACKING/1_Video_Segmentation/MML_Video_Split.ipynb" filename="MML_Video_Split.ipynb") · [Download](https://raw.githubusercontent.com/MultiMobLab/Mobile-Multimodal-Lab/main/3_MOTION_TRACKING/1_Video_Segmentation/MML_Video_Split.ipynb" filename="MML_Video_Split.ipynb")
+
+:::
+
 For each (trimmed) video recording (obtained in @sec-preproc-clip), the script reads the video stream frame by frame, retrieves the native resolution and frame rate from the OpenCV metadata, and slices each frame horizontally into three equal-width sections corresponding to the three camera views. 
-[CODE: 3_MOTION_TRACKING/1_Video_Segmentation/MML_Video_Split.ipynb#video-split-setup]
-These sections are then written out as three separate video files  that preserve the original frame rate and inherit the synchronization of the source recording. Both the output codec/container and the assumed number of cameras per source file are parameterized, allowing the script to be reused for setups with different recording configurations. 
+
+```{.python #video-split-setup include-chunk="../3_MOTION_TRACKING/1_Video_Segmentation/MML_Video_Split.ipynb" chunk="video-split-setup"}
+```
+
+These sections are then written out as three separate video files that preserve the original frame rate and inherit the synchronization of the source recording. Both the output codec/container and the assumed number of cameras per source file are parameterized, allowing the script to be reused for setups with different recording configurations. 
 
 :::
 
@@ -30,12 +48,24 @@ In order to reconstruct 3D coordinates from the 2D landmarks, we computed intrin
 
 ::: {.content-visible when-format="html"}
 
-[Quarto Link with Script and Explanation  MMLab_Calibration_anipose.ipynb]
+::: {.callout-note collapse="false" appearance="simple" icon="false"}
+## Script for Anipose calibration
+
+[View on GitHub](https://github.com/MultiMobLab/Mobile-Multimodal-Lab/blob/main/3_MOTION_TRACKING/2_Video_Calibration/MMLab_Calibration_anipose.ipynb" filename="MMLab_Calibration_anipose.ipynb") · [Download](https://raw.githubusercontent.com/MultiMobLab/Mobile-Multimodal-Lab/main/3_MOTION_TRACKING/2_Video_Calibration/MMLab_Calibration_anipose.ipynb" filename="MMLab_Calibration_anipose.ipynb")
+
+:::
+
 The script iterates through the output of the previous splitting step and bundles together the three corresponding videos (from each session). Aniposelib then processes this three-video bundle by detecting the ChArUco markers in every frame and matching corresponding detections across the synchronized videos, solving jointly for the intrinsic matrix of each camera and the extrinsic transformations between them. The board parameters used in this script are specific to our physical calibration target (i.e., a 7 × 5 ChArUco board with 108-mm squares and 85-mm ArUco markers drawn from the default 4 × 4-bit dictionary of 50 patterns), and should be adjusted by the user if a differently sized board is used. 
-[CODE: 3_MOTION_TRACKING/2_Video_Calibration/MMLab_Calibration_anipose.ipynb#calib-board]
+
+```{.python #calib-board include-chunk="../3_MOTION_TRACKING/2_Video_Calibration/MMLab_Calibration_anipose.ipynb" chunk="calib-board"}
+```
+
 The resulting calibration parameters are then written into a TOML file for each session.
-[CODE: 3_MOTION_TRACKING/2_Video_Calibration/MMLab_Calibration_anipose.ipynb#calib-anipose-run]
-Ideally, average reprojection error is less than 1 pixel (but acceptable until 3 pixels, see Karashchuk et al., 2021) 
+
+```{.python #calib-anipose-run include-chunk="../3_MOTION_TRACKING/2_Video_Calibration/MMLab_Calibration_anipose.ipynb" chunk="calib-anipose-run"}
+```
+
+Ideally, average reprojection error is less than 1 pixel (but acceptable until 3 pixels, see @karashchukAniposeToolkitRobust2021) 
 
 :::
 
@@ -47,11 +77,22 @@ To extract and filter the signals from audio and physiological time series, we u
 
 ::: {.content-visible when-format="html"}
 
-[Quarto Link with Script and Explanation  MMLab_Multimodal_Filtering.ipynb]
+::: {.callout-note collapse="false" appearance="simple" icon="false"}
+## Script for signal filtering
+
+[View on GitHub](https://github.com/MultiMobLab/Mobile-Multimodal-Lab/blob/main/4a_PROCESSED/Script_FILTERING/MML_Multimodal_Filtering.ipynb" filename="MML_Multimodal_Filtering.ipynb") · [Download](https://raw.githubusercontent.com/MultiMobLab/Mobile-Multimodal-Lab/main/4a_PROCESSED/Script_FILTERING/MML_Multimodal_Filtering.ipynb" filename="MML_Multimodal_Filtering.ipynb")
+
+:::
+
 The script is built around the librosa (McFee et al., 2015) and SciPy (Virtanen et al., 2020) libraries and contains two general-purpose filtering methods that are used across all modalities.  The first is a butterworth filter, which can be flexibly implemented as a low-pass, high-pass or bandpass filter depending on the analyses. All Butterworth filters are applied with zero-phase (forward–backward) filtering (via scipy.signal.filtfilt), which eliminates the phase distortion that a single-pass filter would introduce. To prevent boundary artefacts, each signal is padded with 1000 edge-replicated samples before filtering and trimmed back to its original length afterwards. 
-[CODE: 4a_PROCESSED/Script_FILTERING/MML_Multimodal_Filtering.ipynb#filter-butterworth]
+
+```{.python #filter-butterworth include-chunk="../4a_PROCESSED/Script_FILTERING/MML_Multimodal_Filtering.ipynb" chunk="filter-butterworth"}
+```
+
 All high-pass, low-pass, and bandpass filters described in the subsections below use this same Butterworth design unless otherwise noted. The second is a notch filter (via scipy.signal.iirnotch), which is used to suppress narrowband electrical interferences acquired during recordings (in our case, the European grid frequency of 50 Hz). The sharpness of the notch is controlled by a quality factor (Q), where higher values produce a narrower rejection band (we used Q = 30 throughout, which removes the 50-Hz component with minimal distortion of neighbouring frequencies). 
-[CODE: 4a_PROCESSED/Script_FILTERING/MML_Multimodal_Filtering.ipynb#filter-notch]
+
+```{.python #filter-notch include-chunk="../4a_PROCESSED/Script_FILTERING/MML_Multimodal_Filtering.ipynb" chunk="filter-notch"}
+```
 
 :::
 
@@ -60,8 +101,11 @@ From each raw audio time-series, we extracted a smoothed amplitude envelope from
 
 ::: {.content-visible when-format="html"}
 
-[Plot of Raw and Cleaned Audio for Quarto]
-Figure S7. Plot of Raw (Blue) and Filtered (Blue) Audio Signal. 
+::: {#fig-audio fig-scap="Plot of raw (blue) and filtered (blue) audio signal"}
+![](../Assets/Figures/Fig_1_Setup.png){width=90%}
+
+**MISSING Plot of Raw and Cleaned Audio for Quarto**
+:::
 
 :::
 
@@ -70,9 +114,11 @@ To filter the raw ECG signal (sampled at 1 kHz), we first applied a 4th-order hi
 
 ::: {.content-visible when-format="html"}
 
-[Plot of Raw and Cleaned ECG for Quarto]
+::: {#fig-ecgfilt fig-scap="Plot of raw (grey) and filtered (blue) ECG signal"}
+![](../Assets/Figures/Fig_S8_ECGSignal.png){width=90%}
+Plot of raw (grey) and filtered (blue) ECG signal.
 
-Figure S8. Plot of Raw (grey) and Filtered (blue) ECG signal. 
+:::
 
 :::
 
@@ -80,9 +126,11 @@ Figure S8. Plot of Raw (grey) and Filtered (blue) ECG signal.
 The raw EMG signals from the biceps and triceps sensors (sampled at 1K Hz) were processed in three steps to obtain a smoothed muscle activation envelope. Firstly, a 4th-order high-pass filter at 30 Hz removed low-frequency artefacts such as movement-related baseline shifts and any residual cardiac contamination. Secondly, the high-passed signal was full-wave rectified (absolute value), converting the bipolar EMG bursts into a unipolar magnitude signal. Thirdly, a 4th-order low-pass filter at 20 Hz smoothed the rectified signal into a continuous activation envelope that tracks the overall contraction intensity of the muscle over time. This high-pass, rectify-low, pass sequence is a standard approach for extracting linear envelopes from surface EMG [e.g., @delucaFilteringSurfaceEMG2010; @pouwHumanVoiceAligns2025]. Both the biceps and triceps envelopes were processed identically and saved as separate columns in the output CSV.
 
 ::: {.content-visible when-format="html"}
-[Plot of Raw and Cleaned EMG for Quarto]
 
-Figure S9. Plot of Raw (grey) and Filtered (blue) EMG signals for Bicep (top) and Tricep (bottom)
+::: {#fig-emgfilt fig-scap="Plot of raw (grey) and filtered (blue) EMG signals for bicep (top) and tricep (bottom)"}
+![](../Assets/Figures/Fig_S9_EMGSignal.png){width=90%}
+Plot of raw (grey) and filtered (blue) EMG signals for bicep (top) and tricep (bottom).
+:::
 
 :::
 
@@ -90,8 +138,7 @@ Figure S9. Plot of Raw (grey) and Filtered (blue) EMG signals for Bicep (top) an
 The raw respiration signal (sampled at 1 kHz) was smoothed with a 4th-order low-pass filter at 1 Hz to isolate the slow respiratory waveform and remove high-frequency noise from the piezoelectric sensor. The resulting continuous time series the cyclical inhalation and exhalation cycles rather than very finescale fluctuations in chest kinematics. 
 
 ::: {.content-visible when-format="html"}
-[Plot of Raw and Cleaned Resp for Quarto]
-
+**MISSING [Plot of Raw and Cleaned Resp for Quarto]**
 :::
 
 ## Multimodal Signal Merging {#sec-process-merging}
@@ -99,24 +146,29 @@ The final processing step merges all the individual filtered signals into a sing
 
 To address this, the script performs three operations: 
 
->(1) time-zeros each stream and maps motion frame indices to LSL timestamps; 
+(1) time-zeros each stream and maps motion frame indices to LSL timestamps; 
 
 ::: {.content-visible when-format="html"}
-[CODE: 4a_PROCESSED/Script_FILTERING/MML_Multimodal_Filtering.ipynb#merge-frame-to-lsl]
+
+```{.python #merge-frame-to-lsl include-chunk="../4a_PROCESSED/Script_FILTERING/MML_Multimodal_Filtering.ipynb" chunk="merge-frame-to-lsl"}
+```
+:::
+
+(2) resamples all modalities to a 1 kHz vector using linear interpolation (whereby prior low-pass filtering perfomed in @sec-process-other prevents resampling artefacts); 
+
+::: {.content-visible when-format="html"}
+
+```{.python #merge-time-grid include-chunk="../4a_PROCESSED/Script_FILTERING/MML_Multimodal_Filtering.ipynb" chunk="merge-time-grid"}
+```
 
 :::
 
->(2) resamples all modalities to a 1 kHz vector using linear interpolation (whereby prior low-pass filtering perfomed in @sec-process-other prevents resampling artefacts); 
+(3) concatenates all signals into a single trial-level CSV.
 
 ::: {.content-visible when-format="html"}
-[CODE: 4a_PROCESSED/Script_FILTERING/MML_Multimodal_Filtering.ipynb#merge-time-grid]
 
-:::
-
->and (3) concatenates all signals into a single trial-level CSV.
-
-::: {.content-visible when-format="html"}
-[CODE: 4a_PROCESSED/Script_FILTERING/MML_Multimodal_Filtering.ipynb#merge-resample]
+```{.python #merge-resample include-chunk="../4a_PROCESSED/Script_FILTERING/MML_Multimodal_Filtering.ipynb" chunk="merge-resample"}
+```
 
 :::
 

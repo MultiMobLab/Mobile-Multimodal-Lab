@@ -19,12 +19,12 @@ Given this context, a central question within the field of multimodal research i
 
 With this in mind, here we introduce the Mobile Multimodal Laboratory (MMLab). The MMLab project provides an affordable, open-source solution to anyone interested in capturing multimodal human behaviors in both controlled and ecological environments. It comprises a suite of freely available resources – i.e., the present paper, a detailed Quarto manual and a comprehensive coding repository – specifically designed to guide users through all the steps entailed in building a fully functional mobile multimodal lab, including synchronizing, recording, and analysing data streams of interest. The MMLab was built around the following key features:  
 
->(i) *Accessibility:* all documentation, code, and tutorials are open sourced to ensure broad accessibility, transparency, and reuse across research communities.
->(ii) *Affordability:* the proposed setup (video recording optimized for 3D motion tracking, audio-recording, and physiological signals from two participants) can be fully assembled for under 10,000€, as it relies on low-cost components and, whenever possible, non-proprietary hardware and software.
->(iii) *Portability:* MMLab is designed to be compact and easily transportable, allowing researchers to use it in a range of testing environments beyond traditional lab spaces.
->(iv) *Built-in Integration and Synchronization:* data from each recording device is centrally integrated through the LabStreamingLayer [LSL, @kotheLabStreamingLayer2025], which allows for precise temporal synchronization of multimodal streams at the level of recording.
->(v) *Modularity:* the setup supports a wide range of interchangeable components and sensors compatible with LSL, allowing researchers to customize the lab to suit specific research goals.
->(vi) *Community-maintenance:* MMLab aims to gather researchers interested in expanding and maintaining the current infrastructure to ensure longevity of the project, solve common troubleshooting issues, or implement demands from the community. 
+(i) *Accessibility:* all documentation, code, and tutorials are open sourced to ensure broad accessibility, transparency, and reuse across research communities.
+(ii) *Affordability:* the proposed setup (video recording optimized for 3D motion tracking, audio-recording, and physiological signals from two participants) can be fully assembled for under 10,000€, as it relies on low-cost components and, whenever possible, non-proprietary hardware and software.
+(iii) *Portability:* MMLab is designed to be compact and easily transportable, allowing researchers to use it in a range of testing environments beyond traditional lab spaces.
+(iv) *Built-in Integration and Synchronization:* data from each recording device is centrally integrated through the LabStreamingLayer [LSL, @kotheLabStreamingLayer2025], which allows for precise temporal synchronization of multimodal streams at the level of recording.
+(v) *Modularity:* the setup supports a wide range of interchangeable components and sensors compatible with LSL, allowing researchers to customize the lab to suit specific research goals.
+(vi) *Community-maintenance:* MMLab aims to gather researchers interested in expanding and maintaining the current infrastructure to ensure longevity of the project, solve common troubleshooting issues, or implement demands from the community. 
 
 ::: {.content-hidden when-format="html"}
 The present paper serves both as an introductory guide and a step-by-step tutorial designed to walk researchers and technical staff through the process of assembling and operating the MMLab. Alongside the manuscript, we also provide an online manual available at [https://multimoblab.github.io/Mobile-Multimodal-Lab/](https://multimoblab.github.io/Mobile-Multimodal-Lab/Tutorial/index.qmd). The online manual is an extended copy of this manuscript: it provides additional technical details and more in-depth explanations of scripts that enable implementations of all steps. Unlike this manuscript, it is meant to be regularly updated to resolve issues, implement technological innovations, or accommodate wishes of MMLab users.
@@ -32,6 +32,6 @@ The present paper serves both as an introductory guide and a step-by-step tutori
 :::
 
 ::: {.content-visible when-format="html"}
-Here write sth
+The present online manual serves a step-by-step tutorial desgined to walk researchers and technical staff through the process of assembling and operating MMLab. It provides technical details and in-depth explanations of the individual steps. Moreover, each step of the pipeline is connected with relevant coding scripts that are part of the Github repository to best illustrate the individual methods for recording, processing or analyses. The manual is meant to be regularly update to resolve issues, implement technological innovations, or accommodate wishes of MMLab users.
 
 :::

@@ -164,7 +164,7 @@ div.csl-indent {
       <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
         <i class="bi bi-layout-text-sidebar-reverse"></i>
       </button>
-        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../Tutorial/Method-overview.html">II. Methods</a></li><li class="breadcrumb-item"><a href="../Tutorial/Method-preprocessing.html">Processing</a></li></ol></nav>
+        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../Tutorial/Method-overview.html">Methods</a></li><li class="breadcrumb-item"><a href="../Tutorial/Method-preprocessing.html">Tutorial: Pre-Processing</a></li></ol></nav>
         <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
         </a>
       <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
@@ -193,13 +193,13 @@ div.csl-indent {
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../Tutorial/Introduction.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">I. Introduction</span></a>
+ <span class="menu-text">Introduction</span></a>
   </div>
 </li>
         <li class="sidebar-item sidebar-item-section">
       <div class="sidebar-item-container"> 
             <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true">
- <span class="menu-text">II. Methods</span></a>
+ <span class="menu-text">Methods</span></a>
           <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true" aria-label="Toggle section">
             <i class="bi bi-chevron-right ms-2"></i>
           </a> 
@@ -226,33 +226,69 @@ div.csl-indent {
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../Tutorial/Method-preprocessing.html" class="sidebar-item-text sidebar-link active">
- <span class="menu-text">Processing</span></a>
+ <span class="menu-text">Tutorial: Pre-Processing</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../2_PREPROCESSING/1_XDF_PROCESSING/MML_XDF_Preprocessing.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Script: XDF Pre-Processing</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../2_PREPROCESSING/2_AudioVideo_Sync/MML_VideoAudio_Sync.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Script: Audio-Video Pre-processing</span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../Tutorial/Method-processing.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Motion tracking</span></a>
+ <span class="menu-text">Tutorial: Signal Processing</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../3_MOTION_TRACKING/1_Video_Segmentation/MML_Video_Split.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Script: Video Splitting</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../3_MOTION_TRACKING/2_Video_Calibration/MMLab_Calibration_anipose.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Script: Anipose Calibration</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../4a_PROCESSED/Script_FILTERING/MML_Multimodal_Filtering.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Script: Signal Filtering</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../Tutorial/Analyses.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Tutorial: Analyses</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../4b_SynchronyAnalyses/MML_Mutual_Information_Analyses.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Script: Mutual Information Analyses</span></a>
   </div>
 </li>
       </ul>
   </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../Tutorial/Analysis.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">III. Analysis</span></a>
-  </div>
-</li>
-        <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
   <a href="../Tutorial/Results.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">IV. Results</span></a>
+ <span class="menu-text">Results</span></a>
   </div>
 </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../Tutorial/Discussion.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">V. Conclusions</span></a>
+ <span class="menu-text">Conclusions</span></a>
   </div>
 </li>
     </ul>
@@ -265,66 +301,200 @@ div.csl-indent {
     <h2 id="toc-title">On this page</h2>
    
   <ul>
-  <li><a href="#sec-preproc" id="toc-sec-preproc" class="nav-link active" data-scroll-target="#sec-preproc"><span class="header-section-number">1</span> Preprocessing of Multimodal Data</a>
+  <li><a href="#sec-preproc" id="toc-sec-preproc" class="nav-link active" data-scroll-target="#sec-preproc"><span class="header-section-number">2</span> Preprocessing of Multimodal Data</a>
   <ul class="collapse">
-  <li><a href="#sec-preproc-extract" id="toc-sec-preproc-extract" class="nav-link" data-scroll-target="#sec-preproc-extract"><span class="header-section-number">1.1</span> Stream Extraction &amp; Conversion</a></li>
-  <li><a href="#sec-preproc-segment" id="toc-sec-preproc-segment" class="nav-link" data-scroll-target="#sec-preproc-segment"><span class="header-section-number">1.2</span> Stream Segmentation</a></li>
-  <li><a href="#sec-preproc-clip" id="toc-sec-preproc-clip" class="nav-link" data-scroll-target="#sec-preproc-clip"><span class="header-section-number">1.3</span> Clipping Raw Videos</a></li>
-  <li><a href="#sec-preproc-merge" id="toc-sec-preproc-merge" class="nav-link" data-scroll-target="#sec-preproc-merge"><span class="header-section-number">1.4</span> Merging Clipped Videos with Audios</a></li>
+  <li><a href="#sec-preproc-extract" id="toc-sec-preproc-extract" class="nav-link" data-scroll-target="#sec-preproc-extract"><span class="header-section-number">2.1</span> Stream Extraction &amp; Conversion</a></li>
+  <li><a href="#sec-preproc-segment" id="toc-sec-preproc-segment" class="nav-link" data-scroll-target="#sec-preproc-segment"><span class="header-section-number">2.2</span> Stream Segmentation</a></li>
+  <li><a href="#sec-preproc-clip" id="toc-sec-preproc-clip" class="nav-link" data-scroll-target="#sec-preproc-clip"><span class="header-section-number">2.3</span> Clipping Raw Videos</a></li>
+  <li><a href="#sec-preproc-merge" id="toc-sec-preproc-merge" class="nav-link" data-scroll-target="#sec-preproc-merge"><span class="header-section-number">2.4</span> Merging Clipped Videos with Audios</a></li>
   </ul></li>
   </ul>
 </nav>
     </div>
 <!-- main -->
-<main class="content" id="quarto-document-content"><header id="title-block-header" class="quarto-title-block"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../Tutorial/Method-overview.html">II. Methods</a></li><li class="breadcrumb-item"><a href="../Tutorial/Method-preprocessing.html">Processing</a></li></ol></nav><h1 class="title display-7"></h1></header><div class="quarto-title-block"><div class="quarto-title-tools-only"><button type="button" class="btn code-tools-button" id="quarto-code-tools-source"><i class="bi"></i> Code</button></div></div>
+<main class="content" id="quarto-document-content"><header id="title-block-header" class="quarto-title-block"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../Tutorial/Method-overview.html">Methods</a></li><li class="breadcrumb-item"><a href="../Tutorial/Method-preprocessing.html">Tutorial: Pre-Processing</a></li></ol></nav><h1 class="title display-7"></h1></header><div class="quarto-title-block"><div class="quarto-title-tools-only"><button type="button" class="btn code-tools-button" id="quarto-code-tools-source"><i class="bi"></i> Code</button></div></div>
 
 
 
 
-<section id="sec-preproc" class="level1" data-number="1">
-<h1 data-number="1"><span class="header-section-number">1</span> Preprocessing of Multimodal Data</h1>
+<section id="sec-preproc" class="level1" data-number="2">
+<h1 data-number="2"><span class="header-section-number">2</span> Preprocessing of Multimodal Data</h1>
 <p>Following multimodal data acquisition via the LabStreamingLayer (LSL), the resulting dataset for both participants consisted of (i) a single .xdf file containing all LSL-recorded data streams (time-marked events, video frame-index metadata, audio time-series, ECG, two EMG channels and respiration time-series) and (ii) two externally stored composite videos (each one containing three frame-synced videos from each camera trios).</p>
-<p>This section details the pipeline we employed to transform this unified .xdf file recording and corresponding raw videos into structured data sets ready for further analyses. Specifically, we outline the processes of <strong>(<a href="#sec-preproc-extract" class="quarto-xref">1.1</a>)</strong> extracting and converting each stream, <strong>(<a href="#sec-preproc-segment" class="quarto-xref">1.2</a>)</strong> segmenting the streams based on common LSL timestamps, <strong>(<a href="#sec-preproc-clip" class="quarto-xref">1.3</a>)</strong> clipping the raw videos, and <strong>(<a href="#sec-preproc-merge" class="quarto-xref">1.4</a>)</strong> merging the clipped videos with the corresponding audios. A graphical representation of this preprocessing pipeline can be seen in Figure 2.</p>
+<p>This section details the pipeline we employed to transform this unified .xdf file recording and corresponding raw videos into structured data sets ready for further analyses. Specifically, we outline the processes of <strong>(<a href="#sec-preproc-extract" class="quarto-xref">2.1</a>)</strong> extracting and converting each stream, <strong>(<a href="#sec-preproc-segment" class="quarto-xref">2.2</a>)</strong> segmenting the streams based on common LSL timestamps, <strong>(<a href="#sec-preproc-clip" class="quarto-xref">2.3</a>)</strong> clipping the raw videos, and <strong>(<a href="#sec-preproc-merge" class="quarto-xref">2.4</a>)</strong> merging the clipped videos with the corresponding audios. A graphical representation of this preprocessing pipeline can be seen in Figure 2.</p>
 <div id="fig-preprocessing" class="quarto-float quarto-figure quarto-figure-center anchored" data-fig-scap="A graphical illustration of the preprocessing pipeline">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-preprocessing-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-<img src="../Assets/Figures/Fig_1_Setup.png" class="img-fluid figure-img" style="width:90.0%">
+<img src="../Assets/Figures/Fig_2_Piepeline.png" class="img-fluid figure-img" style="width:90.0%">
 </div>
 <figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-preprocessing-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Figure&nbsp;1: NEED THE PROPER FIGURE From the unitary XDF file (A), we extracted each stream and converted it into a workable .csv format (B). We then segmented each stream (C) based on the common LSL time stamps of the Marker Events (denoting relevant events during the experimental task), resulting in multiple time segments for each data stream (corresponding to the relevant experimental periods). The externally stored composite videos (each containing three frame-synced videos from each camera trio) were then clipped according to corresponding video frame numbers in the shared LSL time (D) and aligned to the corresponding (and now synchronized) audio recordings (E). The color-coding of the streams represents the different modalities (blue: video, red: audio, purple: physiology), differently shaded for P1 and P2.
+Figure&nbsp;1: From the unitary XDF file (A), we extracted each stream and converted it into a workable .csv format (B). We then segmented each stream (C) based on the common LSL time stamps of the Marker Events (denoting relevant events during the experimental task), resulting in multiple time segments for each data stream (corresponding to the relevant experimental periods). The externally stored composite videos (each containing three frame-synced videos from each camera trio) were then clipped according to corresponding video frame numbers in the shared LSL time (D) and aligned to the corresponding (and now synchronized) audio recordings (E). The color-coding of the streams represents the different modalities (blue: video, red: audio, purple: physiology), differently shaded for P1 and P2.
 </figcaption>
 </figure>
 </div>
-<section id="sec-preproc-extract" class="level2" data-number="1.1">
-<h2 data-number="1.1" class="anchored" data-anchor-id="sec-preproc-extract"><span class="header-section-number">1.1</span> Stream Extraction &amp; Conversion</h2>
+<section id="sec-preproc-extract" class="level2" data-number="2.1">
+<h2 data-number="2.1" class="anchored" data-anchor-id="sec-preproc-extract"><span class="header-section-number">2.1</span> Stream Extraction &amp; Conversion</h2>
 <p>We use a custom Python script to extract the individual multimodal streams from the unified .xdf file, convert them into workable .csv files, and segment them based on the marker events timestamps.</p>
-<p>[Quarto Link with Script and Explanation: MML_XDF_Preprocessing.ipynb]</p>
-<p>Using the pyxdf library, the script loads and parses the .xdf files hierarchically at the meta-data level of each stream (which includes the stream’s name, type, nominal sampling rate, channel labels, and time stamps).</p>
-<p>[CODE: 2_PREPROCESSING/1_XDF_PROCESSING/MML_XDF_Preprocessing.ipynb#xdf-load] [CODE: 2_PREPROCESSING/1_XDF_PROCESSING/MML_XDF_Preprocessing.ipynb#xdf-stream-metadata]. Because stream metadata data may vary across sessions depending on device configuration or recording order, we performed a naming standardization procedure according to the experiment-specific configuration (e.g., explicitly assigning streams to Participant 1 or Participant 2 and labeling physiological channels consistently) to ensure consistent referencing across streams. [CODE: 2_PREPROCESSING/1_XDF_PROCESSING/MML_XDF_Preprocessing.ipynb#xdf-load-rename].</p>
+<div class="callout callout-style-simple callout-note no-icon callout-titled">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-1-contents" aria-controls="callout-1" aria-expanded="true" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Note</span>Script for XDF processing
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-1" class="callout-1-contents callout-collapse collapse show">
+<div class="callout-body-container callout-body">
+<p><a href="https://github.com/MultiMobLab/Mobile-Multimodal-Lab/blob/main/2_PREPROCESSING/1_XDF_PROCESSING/MML_XDF_Preprocessing.ipynb%22%20filename=%22MML_XDF_Preprocessing.ipynb%22">View on GitHub</a> · <a href="https://raw.githubusercontent.com/MultiMobLab/Mobile-Multimodal-Lab/main/2_PREPROCESSING/1_XDF_PROCESSING/MML_XDF_Preprocessing.ipynb%22%20filename=%22MML_XDF_Preprocessing.ipynb%22">Download</a></p>
+</div>
+</div>
+</div>
+<p>Using the pyxdf library, the script loads and parses the .xdf files hierarchically at the meta-data level of each stream.</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="xdf-load"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="xdf-load-1"><a href="#xdf-load-1" aria-hidden="true" tabindex="-1"></a>    streams, header <span class="op">=</span> pyxdf.load_xdf(xdf_file)    <span class="co"># Loading steams and header information from each XDF file usign the load_xdf function from the pyxdf library. </span></span>
+<span id="xdf-load-2"><a href="#xdf-load-2" aria-hidden="true" tabindex="-1"></a>    fnam <span class="op">=</span> os.path.basename(xdf_file)[:<span class="op">-</span><span class="dv">4</span>]        <span class="co"># Extract the file name from the path and assings it to fnam, whilst removing the '.xdf' extension (i.e., the last 4 characters in the string)</span></span>
+<span id="xdf-load-3"><a href="#xdf-load-3" aria-hidden="true" tabindex="-1"></a></span>
+<span id="xdf-load-4"><a href="#xdf-load-4" aria-hidden="true" tabindex="-1"></a>    </span>
+<span id="xdf-load-5"><a href="#xdf-load-5" aria-hidden="true" tabindex="-1"></a>    <span class="co"># Renaming streams using the rename_dict and rename_function (if names match dictionary)</span></span>
+<span id="xdf-load-6"><a href="#xdf-load-6" aria-hidden="true" tabindex="-1"></a>    <span class="bu">print</span>(<span class="st">'Renaming streams based on the dictionary mapping'</span>)</span>
+<span id="xdf-load-7"><a href="#xdf-load-7" aria-hidden="true" tabindex="-1"></a>    streams <span class="op">=</span> rename_streams(streams, rename_dict)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<p>The metadata include the stream’s name, type, nominal sampling rate, channel labels, and time stamps.</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="xdf-stream-metadata"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="xdf-stream-metadata-1"><a href="#xdf-stream-metadata-1" aria-hidden="true" tabindex="-1"></a>        timeseries_name <span class="op">=</span> stream[<span class="st">'info'</span>][<span class="st">'name'</span>][<span class="dv">0</span>]                    <span class="co"># Extracts name of each steams (dictionary structure) and assigns it to timeseries_name (e.g., Mic). </span></span>
+<span id="xdf-stream-metadata-2"><a href="#xdf-stream-metadata-2" aria-hidden="true" tabindex="-1"></a>        timeseries_type <span class="op">=</span> stream[<span class="st">'info'</span>][<span class="st">'type'</span>][<span class="dv">0</span>]</span>
+<span id="xdf-stream-metadata-3"><a href="#xdf-stream-metadata-3" aria-hidden="true" tabindex="-1"></a>        timevec         <span class="op">=</span> stream[<span class="st">'time_stamps'</span>]                                <span class="co"># Extract the time_stamps (i.e.,LSL TIMESTAMPS) from the "stream" dictionary and assigns it to the variable timevec</span></span>
+<span id="xdf-stream-metadata-4"><a href="#xdf-stream-metadata-4" aria-hidden="true" tabindex="-1"></a>        timeseries      <span class="op">=</span> stream[<span class="st">'time_series'</span>]                                <span class="co"># Extract the time_series (i.e., DATA) from the "stream" dictionary and </span></span>
+<span id="xdf-stream-metadata-5"><a href="#xdf-stream-metadata-5" aria-hidden="true" tabindex="-1"></a>        samplerate      <span class="op">=</span> <span class="bu">round</span>(<span class="bu">float</span>(stream[<span class="st">'info'</span>][<span class="st">'nominal_srate'</span>][<span class="dv">0</span>]))     <span class="co"># Extracts the rounded sampling rate (nominal_srate) and assings it to samplerate </span></span>
+<span id="xdf-stream-metadata-6"><a href="#xdf-stream-metadata-6" aria-hidden="true" tabindex="-1"></a>        channelcount    <span class="op">=</span> <span class="bu">int</span>(stream[<span class="st">'info'</span>][<span class="st">'channel_count'</span>][<span class="dv">0</span>])              <span class="co"># Extracts the number of channel for each steams and assigns it to channelcount (as an integer)</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<p>Because stream metadata data may vary across sessions depending on device configuration or recording order, we performed a naming standardization procedure according to the experiment-specific configuration (e.g., explicitly assigning streams to Participant 1 or Participant 2 and labeling physiological channels consistently) to ensure consistent referencing across streams.</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="xdf-load-rename"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="xdf-load-rename-1"><a href="#xdf-load-rename-1" aria-hidden="true" tabindex="-1"></a><span class="co"># IF NEEDED: Create a dictionary mapping from old stream names to new stream names (# Edit and add more mappings as needed.) </span></span>
+<span id="xdf-load-rename-2"><a href="#xdf-load-rename-2" aria-hidden="true" tabindex="-1"></a>     <span class="co"># (This dictionary mapping is based both of the stream_names and stream_types because in our case we have 2 streams with the same name (but different types)) </span></span>
+<span id="xdf-load-rename-3"><a href="#xdf-load-rename-3" aria-hidden="true" tabindex="-1"></a>rename_dict <span class="op">=</span> {</span>
+<span id="xdf-load-rename-4"><a href="#xdf-load-rename-4" aria-hidden="true" tabindex="-1"></a>    (<span class="st">'MyWebcamFrameStream_1'</span>, <span class="st">'frameNR'</span>): <span class="st">'Video_P1'</span>,</span>
+<span id="xdf-load-rename-5"><a href="#xdf-load-rename-5" aria-hidden="true" tabindex="-1"></a>    (<span class="st">'MyWebcamFrameStream_2'</span>, <span class="st">'frameNR'</span>): <span class="st">'Video_P2'</span>,</span>
+<span id="xdf-load-rename-6"><a href="#xdf-load-rename-6" aria-hidden="true" tabindex="-1"></a>    (<span class="st">'Mic'</span>, <span class="st">'voice'</span>): <span class="st">'Mic_P1'</span>,</span>
+<span id="xdf-load-rename-7"><a href="#xdf-load-rename-7" aria-hidden="true" tabindex="-1"></a>    (<span class="st">'Mic_004'</span>, <span class="st">'voice'</span>): <span class="st">'Mic_P2'</span>,</span>
+<span id="xdf-load-rename-8"><a href="#xdf-load-rename-8" aria-hidden="true" tabindex="-1"></a>    (<span class="st">'OpenSignals'</span>, <span class="st">'00:07:80:8C:06:6A'</span>): <span class="st">'PLUX_P2'</span>,</span>
+<span id="xdf-load-rename-9"><a href="#xdf-load-rename-9" aria-hidden="true" tabindex="-1"></a>    (<span class="st">'OpenSignals'</span>, <span class="st">'00:07:80:D8:A8:81'</span>): <span class="st">'PLUX_P1'</span></span>
+<span id="xdf-load-rename-10"><a href="#xdf-load-rename-10" aria-hidden="true" tabindex="-1"></a>}</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <p>Each stream is then extracted as the raw time series together with their corresponding LSL timestamps, organized into a tabular structure and exported as a workable .csv file.<br>
 Audio streams were separately converted into standard .wav files using the <code>SciPy</code> library at their declared sampling frequency (i.e., 16 kHz). An additional noise-reduction using the <code>noisereduce</code> library <span class="citation" data-cites="sainburgTimsainbNoisereduceV102019">(<a href="#ref-sainburgTimsainbNoisereduceV102019" role="doc-biblioref">Sainburg 2019</a>)</span> was also applied with a pre-defined stationary threshold of 1.5 to reduce background noise.</p>
-<p>[CODE: 2_PREPROCESSING/1_XDF_PROCESSING/MML_XDF_Preprocessing.ipynb#xdf-denoise].</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="xdf-denoise"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="xdf-denoise-1"><a href="#xdf-denoise-1" aria-hidden="true" tabindex="-1"></a>                rate, data <span class="op">=</span> wavfile.read(subfolder_path_wav)                           <span class="co"># Load the audio data from the saved WAV file</span></span>
+<span id="xdf-denoise-2"><a href="#xdf-denoise-2" aria-hidden="true" tabindex="-1"></a>                </span>
+<span id="xdf-denoise-3"><a href="#xdf-denoise-3" aria-hidden="true" tabindex="-1"></a>                reduced_noise <span class="op">=</span> nr.reduce_noise(y<span class="op">=</span>data, sr<span class="op">=</span>rate, n_std_thresh_stationary<span class="op">=</span>noise_reducelevel, stationary<span class="op">=</span><span class="va">True</span>)    <span class="co"># Perform noise reduction based on the noise_reducelevel </span></span>
+<span id="xdf-denoise-4"><a href="#xdf-denoise-4" aria-hidden="true" tabindex="-1"></a>                </span>
+<span id="xdf-denoise-5"><a href="#xdf-denoise-5" aria-hidden="true" tabindex="-1"></a>                subfolder_path_wav_2 <span class="op">=</span> os.path.join(subfolder_path, <span class="ss">f'</span><span class="sc">{</span>file_name<span class="sc">}</span><span class="ss">_denoised.wav'</span>)</span>
+<span id="xdf-denoise-6"><a href="#xdf-denoise-6" aria-hidden="true" tabindex="-1"></a>                 <span class="co"># Normalize the path for the denoised file</span></span>
+<span id="xdf-denoise-7"><a href="#xdf-denoise-7" aria-hidden="true" tabindex="-1"></a>                subfolder_path_wav_2 <span class="op">=</span> os.path.normpath(subfolder_path_wav_2)</span>
+<span id="xdf-denoise-8"><a href="#xdf-denoise-8" aria-hidden="true" tabindex="-1"></a>               </span>
+<span id="xdf-denoise-9"><a href="#xdf-denoise-9" aria-hidden="true" tabindex="-1"></a>                wavfile.write(subfolder_path_wav_2, rate, reduced_noise)                                                        <span class="co"># Save the noise-reduced audio data as a new WAV file at the defined location</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </section>
-<section id="sec-preproc-segment" class="level2" data-number="1.2">
-<h2 data-number="1.2" class="anchored" data-anchor-id="sec-preproc-segment"><span class="header-section-number">1.2</span> Stream Segmentation</h2>
+<section id="sec-preproc-segment" class="level2" data-number="2.2">
+<h2 data-number="2.2" class="anchored" data-anchor-id="sec-preproc-segment"><span class="header-section-number">2.2</span> Stream Segmentation</h2>
 <p>In the same script, we also perform a temporal segmentation of each .csv data stream using the shared LSL timestamps of the Event Marker stream, corresponding to our experimentally relevant time boundaries (i.e., start and end trial of each condition).</p>
-<p>[CODE: 2_PREPROCESSING/1_XDF_PROCESSING/MML_XDF_Preprocessing.ipynb#xdf-seg-markers].</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="xdf-seg-markers"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="xdf-seg-markers-1"><a href="#xdf-seg-markers-1" aria-hidden="true" tabindex="-1"></a>            <span class="co"># Find the corresponding LSL times in the Marker stream based on start_event and end_event</span></span>
+<span id="xdf-seg-markers-2"><a href="#xdf-seg-markers-2" aria-hidden="true" tabindex="-1"></a>            start_time <span class="op">=</span> <span class="va">None</span></span>
+<span id="xdf-seg-markers-3"><a href="#xdf-seg-markers-3" aria-hidden="true" tabindex="-1"></a>            end_time <span class="op">=</span> <span class="va">None</span></span>
+<span id="xdf-seg-markers-4"><a href="#xdf-seg-markers-4" aria-hidden="true" tabindex="-1"></a>            <span class="cf">for</span> idx, event <span class="kw">in</span> <span class="bu">enumerate</span>(marker_stream[<span class="st">'time_series'</span>]):  <span class="co"># enumerate the events (i.e., 'time_series in XDF stream') in the marker stream</span></span>
+<span id="xdf-seg-markers-5"><a href="#xdf-seg-markers-5" aria-hidden="true" tabindex="-1"></a>                <span class="cf">if</span> event[<span class="dv">0</span>] <span class="op">==</span> start_event.strip():</span>
+<span id="xdf-seg-markers-6"><a href="#xdf-seg-markers-6" aria-hidden="true" tabindex="-1"></a>                    start_time <span class="op">=</span> marker_stream[<span class="st">'time_stamps'</span>][idx]  <span class="co"># Find the corresponding LSL time in the Marker stream based on start_event</span></span>
+<span id="xdf-seg-markers-7"><a href="#xdf-seg-markers-7" aria-hidden="true" tabindex="-1"></a>                <span class="cf">elif</span> event[<span class="dv">0</span>] <span class="op">==</span> end_event.strip():</span>
+<span id="xdf-seg-markers-8"><a href="#xdf-seg-markers-8" aria-hidden="true" tabindex="-1"></a>                    end_time <span class="op">=</span> marker_stream[<span class="st">'time_stamps'</span>][idx]  <span class="co"># Find the corresponding LSL time in the Marker stream based on end_event</span></span>
+<span id="xdf-seg-markers-9"><a href="#xdf-seg-markers-9" aria-hidden="true" tabindex="-1"></a>            </span>
+<span id="xdf-seg-markers-10"><a href="#xdf-seg-markers-10" aria-hidden="true" tabindex="-1"></a>            <span class="cf">if</span> start_time <span class="kw">is</span> <span class="va">None</span> <span class="kw">or</span> end_time <span class="kw">is</span> <span class="va">None</span>:</span>
+<span id="xdf-seg-markers-11"><a href="#xdf-seg-markers-11" aria-hidden="true" tabindex="-1"></a>                <span class="bu">print</span>(<span class="ss">f"Could not find both events: </span><span class="sc">{</span>start_event<span class="sc">}</span><span class="ss"> or </span><span class="sc">{</span>end_event<span class="sc">}</span><span class="ss">"</span>)</span>
+<span id="xdf-seg-markers-12"><a href="#xdf-seg-markers-12" aria-hidden="true" tabindex="-1"></a>                </span>
+<span id="xdf-seg-markers-13"><a href="#xdf-seg-markers-13" aria-hidden="true" tabindex="-1"></a>            <span class="co"># create a dictionary with the start and end events and the corresponding start and end times stored as tuples</span></span>
+<span id="xdf-seg-markers-14"><a href="#xdf-seg-markers-14" aria-hidden="true" tabindex="-1"></a>            time_pairs <span class="op">=</span> {(start_event.strip(), end_event.strip()): (start_time, end_time)}   </span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <p>This is achieved by identifying the relevant start-end pairs based on a flexible, user-defined segmentation method using the shared LSL time (e.g., full-session segmentation, condition based segmentation, trial-level segmentation, custom defined timings). The final output of this preprocessing stage was hierarchically organized into folders structured by participant ID, session number and type of segmentation, allowing for organized multimodal post-processing.</p>
-<p>[CODE: 2_PREPROCESSING/1_XDF_PROCESSING/MML_XDF_Preprocessing.ipynb#xdf-csv-export].</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="xdf-csv-export"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="xdf-csv-export-1"><a href="#xdf-csv-export-1" aria-hidden="true" tabindex="-1"></a>            <span class="co"># Create a csv compatable matrix from the clipped timevec and timeseries (with column names)</span></span>
+<span id="xdf-csv-export-2"><a href="#xdf-csv-export-2" aria-hidden="true" tabindex="-1"></a>            matrix_aux <span class="op">=</span> np.vstack([np.transpose(clipped_timevec), np.transpose(clipped_timeseries)])  <span class="co"># Create matrix_aux by concatenating the transposed clipped_timevec and clipped_timeseries</span></span>
+<span id="xdf-csv-export-3"><a href="#xdf-csv-export-3" aria-hidden="true" tabindex="-1"></a>            matrix <span class="op">=</span> np.transpose(matrix_aux)  <span class="co"># Create new matrix by tranposing matrix_aux</span></span>
+<span id="xdf-csv-export-4"><a href="#xdf-csv-export-4" aria-hidden="true" tabindex="-1"></a>            column_names <span class="op">=</span> [<span class="st">"LSL_Time"</span>] <span class="op">+</span> [<span class="ss">f"</span><span class="sc">{</span>timeseries_name<span class="sc">}</span><span class="ss">_</span><span class="sc">{</span>label<span class="sc">}</span><span class="ss">"</span> <span class="cf">for</span> label <span class="kw">in</span> channel_labels]</span>
+<span id="xdf-csv-export-5"><a href="#xdf-csv-export-5" aria-hidden="true" tabindex="-1"></a>            df_clipped <span class="op">=</span> pd.DataFrame(matrix, columns<span class="op">=</span>column_names)  <span class="co"># Create a DataFrame df_clipped with the combined data and the appropriate column names</span></span>
+<span id="xdf-csv-export-6"><a href="#xdf-csv-export-6" aria-hidden="true" tabindex="-1"></a>            </span>
+<span id="xdf-csv-export-7"><a href="#xdf-csv-export-7" aria-hidden="true" tabindex="-1"></a>            <span class="co"># Saving this matrix as a csv file</span></span>
+<span id="xdf-csv-export-8"><a href="#xdf-csv-export-8" aria-hidden="true" tabindex="-1"></a>            subfolder_path <span class="op">=</span> os.path.join(output_folder, fnam.split(<span class="st">'_'</span>)[<span class="dv">0</span>], method)    <span class="co"># Create the subfolder path</span></span>
+<span id="xdf-csv-export-9"><a href="#xdf-csv-export-9" aria-hidden="true" tabindex="-1"></a>            file_name <span class="op">=</span> <span class="ss">f'</span><span class="sc">{</span>fnam<span class="sc">}</span><span class="ss">_</span><span class="sc">{</span>timeseries_name<span class="sc">}</span><span class="ss">_</span><span class="sc">{</span>start_event<span class="sc">}</span><span class="ss">_</span><span class="sc">{</span>end_event<span class="sc">}</span><span class="ss">'</span>       <span class="co"># Create the file name</span></span>
+<span id="xdf-csv-export-10"><a href="#xdf-csv-export-10" aria-hidden="true" tabindex="-1"></a>            </span>
+<span id="xdf-csv-export-11"><a href="#xdf-csv-export-11" aria-hidden="true" tabindex="-1"></a>            os.makedirs(subfolder_path, exist_ok<span class="op">=</span><span class="va">True</span>)                                  <span class="co"># Create the subfolder if it doesn't exist</span></span>
+<span id="xdf-csv-export-12"><a href="#xdf-csv-export-12" aria-hidden="true" tabindex="-1"></a>            df_clipped.to_csv(os.path.join(subfolder_path, <span class="ss">f'</span><span class="sc">{</span>file_name<span class="sc">}</span><span class="ss">.csv'</span>), index<span class="op">=</span><span class="va">False</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </section>
-<section id="sec-preproc-clip" class="level2" data-number="1.3">
-<h2 data-number="1.3" class="anchored" data-anchor-id="sec-preproc-clip"><span class="header-section-number">1.3</span> Clipping Raw Videos</h2>
-<p>To align the externally saved composite videos with the rest of the LSL streams, a custom Python script clips each composite video based on the corresponding frame indices that were sent to LSL during data collection and processed into workable.csv (<a href="#sec-preproc-clip" class="quarto-xref">Section&nbsp;1.3</a>)</p>
-<p>[Quarto Link with Script and Explanation MML_AudioVideo_Sync]</p>
+<section id="sec-preproc-clip" class="level2" data-number="2.3">
+<h2 data-number="2.3" class="anchored" data-anchor-id="sec-preproc-clip"><span class="header-section-number">2.3</span> Clipping Raw Videos</h2>
+<p>To align the externally saved composite videos with the rest of the LSL streams, a custom Python script clips each composite video based on the corresponding frame indices that were sent to LSL during data collection and processed into workable.csv (<a href="#sec-preproc-clip" class="quarto-xref">Section&nbsp;2.3</a>)</p>
+<div class="callout callout-style-simple callout-note no-icon callout-titled">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-2-contents" aria-controls="callout-2" aria-expanded="true" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Note</span>Script for Video processing
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-2" class="callout-2-contents callout-collapse collapse show">
+<div class="callout-body-container callout-body">
+<p><a href="https://github.com/MultiMobLab/Mobile-Multimodal-Lab/blob/main/2_PREPROCESSING/2_AudioVideo_Sync/MML_VideoAudio_Sync.ipynb%22%20filename=%22MML_VideoAudio_Sync.ipynb%22">View on GitHub</a> · <a href="https://raw.githubusercontent.com/MultiMobLab/Mobile-Multimodal-Lab/main/2_PREPROCESSING/2_AudioVideo_Sync/MML_VideoAudio_Sync.ipynb%22%20filename=%22MML_VideoAudio_Sync.ipynb%22">Download</a></p>
+</div>
+</div>
+</div>
 <p>Specifically, using the first and last frame indices from each LSL .csv file (step 2.2), the script trims the corresponding raw video using <code>OpenCV</code> <span class="citation" data-cites="bradskiOpenCVLibrary2000">(<a href="#ref-bradskiOpenCVLibrary2000" role="doc-biblioref">Bradski 2000</a>)</span> to that exact frame range.</p>
-<p>[CODE: 2_PREPROCESSING/2_AudioVideo_Sync/MML_AudioVideo_Sync.ipynb#video-lsl-frame-range].</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="video-lsl-frame-range"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="video-lsl-frame-range-1"><a href="#video-lsl-frame-range-1" aria-hidden="true" tabindex="-1"></a>    <span class="co"># Find the start and end frame numbers in the CSV file </span></span>
+<span id="video-lsl-frame-range-2"><a href="#video-lsl-frame-range-2" aria-hidden="true" tabindex="-1"></a>    start_frame <span class="op">=</span> file_data.iloc[<span class="dv">0</span>, <span class="dv">1</span>]    <span class="co"># Get the first frame (first row, index 0) in the second coluimn (index 1)</span></span>
+<span id="video-lsl-frame-range-3"><a href="#video-lsl-frame-range-3" aria-hidden="true" tabindex="-1"></a>    end_frame   <span class="op">=</span> file_data.iloc[<span class="op">-</span><span class="dv">1</span>, <span class="dv">1</span>]   <span class="co"># Get the last frame (last row, index -1) in the second coluimn (index 1)</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <p>Importantly, the output frame rate is calculated empirically from the LSL data (frame count divided by elapsed time) rather than taken from video metadata, since the latter may not reflect actual frame rate due to dropped frames or other irregularities during acquisition.</p>
-<p>[CODE: 2_PREPROCESSING/2_AudioVideo_Sync/MML_AudioVideo_Sync.ipynb#video-cfr-plan].</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="video-cfr-plan"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="video-cfr-plan-1"><a href="#video-cfr-plan-1" aria-hidden="true" tabindex="-1"></a>    onsets <span class="op">=</span> df.groupby(<span class="st">'frame'</span>)[<span class="st">'abs'</span>].<span class="bu">min</span>().sort_index()</span>
+<span id="video-cfr-plan-2"><a href="#video-cfr-plan-2" aria-hidden="true" tabindex="-1"></a>    frame_numbers <span class="op">=</span> onsets.index.values.astype(<span class="bu">int</span>)</span>
+<span id="video-cfr-plan-3"><a href="#video-cfr-plan-3" aria-hidden="true" tabindex="-1"></a>    frame_times <span class="op">=</span> onsets.values</span>
+<span id="video-cfr-plan-4"><a href="#video-cfr-plan-4" aria-hidden="true" tabindex="-1"></a></span>
+<span id="video-cfr-plan-5"><a href="#video-cfr-plan-5" aria-hidden="true" tabindex="-1"></a>    begin_frame <span class="op">=</span> <span class="bu">int</span>(frame_numbers.<span class="bu">min</span>())</span>
+<span id="video-cfr-plan-6"><a href="#video-cfr-plan-6" aria-hidden="true" tabindex="-1"></a>    end_frame <span class="op">=</span> <span class="bu">int</span>(frame_numbers.<span class="bu">max</span>())</span>
+<span id="video-cfr-plan-7"><a href="#video-cfr-plan-7" aria-hidden="true" tabindex="-1"></a></span>
+<span id="video-cfr-plan-8"><a href="#video-cfr-plan-8" aria-hidden="true" tabindex="-1"></a>    <span class="co"># --- 2. build the output plan: which source frame fills each time slot ---</span></span>
+<span id="video-cfr-plan-9"><a href="#video-cfr-plan-9" aria-hidden="true" tabindex="-1"></a>    t0, t1 <span class="op">=</span> frame_times[<span class="dv">0</span>], frame_times[<span class="op">-</span><span class="dv">1</span>]</span>
+<span id="video-cfr-plan-10"><a href="#video-cfr-plan-10" aria-hidden="true" tabindex="-1"></a>    true_span <span class="op">=</span> t1 <span class="op">-</span> t0</span>
+<span id="video-cfr-plan-11"><a href="#video-cfr-plan-11" aria-hidden="true" tabindex="-1"></a>    n_out <span class="op">=</span> <span class="bu">int</span>(<span class="bu">round</span>(true_span <span class="op">*</span> target_fps)) <span class="op">+</span> <span class="dv">1</span></span>
+<span id="video-cfr-plan-12"><a href="#video-cfr-plan-12" aria-hidden="true" tabindex="-1"></a>    slot_times <span class="op">=</span> t0 <span class="op">+</span> np.arange(n_out) <span class="op">/</span> target_fps</span>
+<span id="video-cfr-plan-13"><a href="#video-cfr-plan-13" aria-hidden="true" tabindex="-1"></a></span>
+<span id="video-cfr-plan-14"><a href="#video-cfr-plan-14" aria-hidden="true" tabindex="-1"></a>    <span class="co"># frame "showing" at each slot = latest onset &lt;= slot time (sample &amp; hold)</span></span>
+<span id="video-cfr-plan-15"><a href="#video-cfr-plan-15" aria-hidden="true" tabindex="-1"></a>    idx <span class="op">=</span> np.searchsorted(frame_times, slot_times, side<span class="op">=</span><span class="st">'right'</span>) <span class="op">-</span> <span class="dv">1</span></span>
+<span id="video-cfr-plan-16"><a href="#video-cfr-plan-16" aria-hidden="true" tabindex="-1"></a>    idx <span class="op">=</span> np.clip(idx, <span class="dv">0</span>, <span class="bu">len</span>(frame_numbers) <span class="op">-</span> <span class="dv">1</span>)</span>
+<span id="video-cfr-plan-17"><a href="#video-cfr-plan-17" aria-hidden="true" tabindex="-1"></a>    plan <span class="op">=</span> frame_numbers[idx]   <span class="co"># source frame number per output slot (monotonic)</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </section>
-<section id="sec-preproc-merge" class="level2" data-number="1.4">
-<h2 data-number="1.4" class="anchored" data-anchor-id="sec-preproc-merge"><span class="header-section-number">1.4</span> Merging Clipped Videos with Audios</h2>
+<section id="sec-preproc-merge" class="level2" data-number="2.4">
+<h2 data-number="2.4" class="anchored" data-anchor-id="sec-preproc-merge"><span class="header-section-number">2.4</span> Merging Clipped Videos with Audios</h2>
 <p>To verify that trimmed video and audio are perfectly synchronized, the same script also allows the user to merge these video-audio pairs using <code>ffmpeg</code>. The video stream is copied without re-encoding to preserve the original visual quality, while the audio stream is re-encoded as AAC, producing a single merged audio-video file in which the two modalities are temporally aligned according to the shared LSL timing.</p>
-<p>[CODE: 2_PREPROCESSING/2_AudioVideo_Sync/MML_AudioVideo_Sync.ipynb#av-ffmpeg-merge]. (In case further debugging is needed due to audio-video de-synchronizations, the script includes an optional step in which the LSL timestamps and frame numbers (from the LSL .csv file) are overlaid onto each frame of the trimmed videos (which already contain a running frame counter created during recording with the MML_Video3Cameras_LSL.py script). This allows the user to visually inspect any possible mismatch between the LSL timing/frames and the native video frames) [CODE: 2_PREPROCESSING/2_AudioVideo_Sync/MML_AudioVideo_Sync.ipynb#av-overlay-lsl].</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="av-ffmpeg-merge"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="av-ffmpeg-merge-1"><a href="#av-ffmpeg-merge-1" aria-hidden="true" tabindex="-1"></a>            <span class="co"># Construct the ffmpeg command to combine the audio and video files</span></span>
+<span id="av-ffmpeg-merge-2"><a href="#av-ffmpeg-merge-2" aria-hidden="true" tabindex="-1"></a>            ffmpeg_command <span class="op">=</span> [</span>
+<span id="av-ffmpeg-merge-3"><a href="#av-ffmpeg-merge-3" aria-hidden="true" tabindex="-1"></a>                <span class="st">'ffmpeg'</span>,              <span class="co"># Call the ffmpeg tool</span></span>
+<span id="av-ffmpeg-merge-4"><a href="#av-ffmpeg-merge-4" aria-hidden="true" tabindex="-1"></a>                <span class="st">'-y'</span>,                  <span class="co"># Overwrite the output file without asking</span></span>
+<span id="av-ffmpeg-merge-5"><a href="#av-ffmpeg-merge-5" aria-hidden="true" tabindex="-1"></a>                <span class="st">'-i'</span>, video_path,      <span class="co"># Specify the input video file</span></span>
+<span id="av-ffmpeg-merge-6"><a href="#av-ffmpeg-merge-6" aria-hidden="true" tabindex="-1"></a>                <span class="st">'-i'</span>, audio_path,      <span class="co"># Specify the input audio file</span></span>
+<span id="av-ffmpeg-merge-7"><a href="#av-ffmpeg-merge-7" aria-hidden="true" tabindex="-1"></a>                <span class="st">'-c:v'</span>, <span class="st">'copy'</span>,        <span class="co"># Copy the CFR video stream without re-encoding</span></span>
+<span id="av-ffmpeg-merge-8"><a href="#av-ffmpeg-merge-8" aria-hidden="true" tabindex="-1"></a>                <span class="st">'-c:a'</span>, <span class="st">'aac'</span>,         <span class="co"># Re-encode the audio stream to AAC format (optimized for playback devices)</span></span>
+<span id="av-ffmpeg-merge-9"><a href="#av-ffmpeg-merge-9" aria-hidden="true" tabindex="-1"></a>                <span class="st">'-map'</span>, <span class="st">'0:v:0'</span>,       <span class="co"># Explicitly map the video stream from input 0</span></span>
+<span id="av-ffmpeg-merge-10"><a href="#av-ffmpeg-merge-10" aria-hidden="true" tabindex="-1"></a>                <span class="st">'-map'</span>, <span class="st">'1:a:0'</span>,       <span class="co"># Explicitly map the audio stream from input 1</span></span>
+<span id="av-ffmpeg-merge-11"><a href="#av-ffmpeg-merge-11" aria-hidden="true" tabindex="-1"></a>                <span class="st">'-af'</span>, <span class="st">'asetpts=PTS-STARTPTS'</span>,  <span class="co"># Rebase audio to start at 0 (overlay behavior)</span></span>
+<span id="av-ffmpeg-merge-12"><a href="#av-ffmpeg-merge-12" aria-hidden="true" tabindex="-1"></a>                <span class="st">'-shortest'</span>,           <span class="co"># End output when the shortest input stream ends</span></span>
+<span id="av-ffmpeg-merge-13"><a href="#av-ffmpeg-merge-13" aria-hidden="true" tabindex="-1"></a>                subfolder_path         <span class="co"># Specify the output file path (video with audio)</span></span>
+<span id="av-ffmpeg-merge-14"><a href="#av-ffmpeg-merge-14" aria-hidden="true" tabindex="-1"></a>            ]</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<p>In case further debugging is needed due to audio-video de-synchronizations, the script includes an optional step in which the LSL timestamps and frame numbers (from the LSL .csv file) are overlaid onto each frame of the trimmed videos (which already contain a running frame counter created during recording with the <code>MML_Video3Cameras_LSL.py</code> script). This allows the user to visually inspect any possible mismatch between the LSL timing/frames and the native video frames</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="av-overlay-lsl"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="av-overlay-lsl-1"><a href="#av-overlay-lsl-1" aria-hidden="true" tabindex="-1"></a>                    <span class="co"># Find the corresponding LSL time and frame number based on the frame counter</span></span>
+<span id="av-overlay-lsl-2"><a href="#av-overlay-lsl-2" aria-hidden="true" tabindex="-1"></a>                    match <span class="op">=</span> file_data[file_data.iloc[:, <span class="dv">1</span>] <span class="op">==</span> <span class="bu">int</span>(current_frame_number)]</span>
+<span id="av-overlay-lsl-3"><a href="#av-overlay-lsl-3" aria-hidden="true" tabindex="-1"></a>                    <span class="cf">if</span> <span class="kw">not</span> match.empty:</span>
+<span id="av-overlay-lsl-4"><a href="#av-overlay-lsl-4" aria-hidden="true" tabindex="-1"></a>                        lsl_time <span class="op">=</span> match.iloc[<span class="dv">0</span>, <span class="dv">0</span>]  <span class="co"># LSL time</span></span>
+<span id="av-overlay-lsl-5"><a href="#av-overlay-lsl-5" aria-hidden="true" tabindex="-1"></a>                        lsl_frame <span class="op">=</span> match.iloc[<span class="dv">0</span>, <span class="dv">1</span>]  <span class="co"># Frame number</span></span>
+<span id="av-overlay-lsl-6"><a href="#av-overlay-lsl-6" aria-hidden="true" tabindex="-1"></a></span>
+<span id="av-overlay-lsl-7"><a href="#av-overlay-lsl-7" aria-hidden="true" tabindex="-1"></a>                        <span class="co"># Overlay the LSL information onto the video frame</span></span>
+<span id="av-overlay-lsl-8"><a href="#av-overlay-lsl-8" aria-hidden="true" tabindex="-1"></a>                        overlay_text <span class="op">=</span> <span class="ss">f'LSL Time: </span><span class="sc">{</span>lsl_time<span class="sc">:.3f}</span><span class="ss">, Frame: </span><span class="sc">{</span><span class="bu">int</span>(lsl_frame)<span class="sc">}</span><span class="ss">'</span></span>
+<span id="av-overlay-lsl-9"><a href="#av-overlay-lsl-9" aria-hidden="true" tabindex="-1"></a>                        <span class="co"># Calculate the center position for the text</span></span>
+<span id="av-overlay-lsl-10"><a href="#av-overlay-lsl-10" aria-hidden="true" tabindex="-1"></a>                        text_size <span class="op">=</span> cv2.getTextSize(overlay_text, cv2.FONT_HERSHEY_SIMPLEX, <span class="dv">1</span>, <span class="dv">2</span>)[<span class="dv">0</span>]</span>
+<span id="av-overlay-lsl-11"><a href="#av-overlay-lsl-11" aria-hidden="true" tabindex="-1"></a>                        text_x <span class="op">=</span> (video_frame_width <span class="op">-</span> text_size[<span class="dv">0</span>]) <span class="op">//</span> <span class="dv">2</span>  <span class="co"># X-coordinate</span></span>
+<span id="av-overlay-lsl-12"><a href="#av-overlay-lsl-12" aria-hidden="true" tabindex="-1"></a>                        text_y <span class="op">=</span> (video_frame_height <span class="op">+</span> text_size[<span class="dv">1</span>]) <span class="op">//</span> <span class="dv">2</span>  <span class="co"># Y-coordinate</span></span>
+<span id="av-overlay-lsl-13"><a href="#av-overlay-lsl-13" aria-hidden="true" tabindex="-1"></a>                        cv2.putText(frame, overlay_text, </span>
+<span id="av-overlay-lsl-14"><a href="#av-overlay-lsl-14" aria-hidden="true" tabindex="-1"></a>                                    (text_x, text_y),  <span class="co"># Position in the center</span></span>
+<span id="av-overlay-lsl-15"><a href="#av-overlay-lsl-15" aria-hidden="true" tabindex="-1"></a>                                    cv2.FONT_HERSHEY_SIMPLEX, <span class="dv">1</span>, </span>
+<span id="av-overlay-lsl-16"><a href="#av-overlay-lsl-16" aria-hidden="true" tabindex="-1"></a>                                    (<span class="dv">255</span>, <span class="dv">255</span>, <span class="dv">255</span>), <span class="dv">2</span>)  <span class="co"># White text with thickness of 2</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 
 
 <!-- -->
@@ -792,95 +962,129 @@ Sainburg, Tim. 2019. <span>“<span class="nocase">noisereduce</span>.”</span>
     }
   });
   </script><div class="modal fade" id="quarto-embedded-source-code-modal" tabindex="-1" aria-labelledby="quarto-embedded-source-code-modal-label" aria-hidden="true"><div class="modal-dialog modal-dialog-scrollable"><div class="modal-content"><div class="modal-header"><h5 class="modal-title" id="quarto-embedded-source-code-modal-label">Source Code</h5><button class="btn-close" data-bs-dismiss="modal"></button></div><div class="modal-body"><div class="">
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb1" data-shortcodes="false"><pre class="sourceCode markdown code-with-copy"><code class="sourceCode markdown"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="fu"># Preprocessing of Multimodal Data {#sec-preproc}</span></span>
-<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a>Following multimodal data acquisition via the LabStreamingLayer (LSL), the resulting dataset for both participants consisted of (i) a single .xdf file containing all LSL-recorded data streams (time-marked events, video frame-index metadata, audio time-series, ECG, two EMG channels and respiration time-series) and (ii) two externally stored composite videos (each one containing three frame-synced videos from each camera trios). </span>
-<span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb1-4"><a href="#cb1-4" aria-hidden="true" tabindex="-1"></a>This section details the pipeline we employed to transform this unified .xdf file recording and corresponding raw videos into structured data sets ready for further analyses. Specifically, we outline the processes of **(-@sec-preproc-extract)** extracting and converting each stream, **(-@sec-preproc-segment)** segmenting the streams based on common LSL timestamps, **(-@sec-preproc-clip)** clipping the raw videos, and **(-@sec-preproc-merge)** merging the clipped videos with the corresponding audios. A graphical representation of this preprocessing pipeline can be seen in Figure 2. </span>
-<span id="cb1-5"><a href="#cb1-5" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb1-6"><a href="#cb1-6" aria-hidden="true" tabindex="-1"></a>::: {#fig-preprocessing fig-scap="A graphical illustration of the preprocessing pipeline"}</span>
-<span id="cb1-7"><a href="#cb1-7" aria-hidden="true" tabindex="-1"></a><span class="al">![](../Assets/Figures/Fig_1_Setup.png)</span>{width=90%}</span>
-<span id="cb1-8"><a href="#cb1-8" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb1-9"><a href="#cb1-9" aria-hidden="true" tabindex="-1"></a>NEED THE PROPER FIGURE From the unitary XDF file (A), we extracted each stream and converted it into a workable .csv format (B). We then segmented each stream (C) based on the common LSL time stamps of the Marker Events (denoting relevant events during the experimental task), resulting in multiple time segments for each data stream (corresponding to the relevant experimental periods). The externally stored composite videos (each containing three frame-synced videos from each camera trio) were then clipped according to corresponding video frame numbers in the shared LSL time (D) and aligned to the corresponding (and now synchronized) audio recordings (E). The color-coding of the streams represents the different modalities (blue: video, red: audio, purple: physiology), differently shaded for P1 and P2. </span>
-<span id="cb1-10"><a href="#cb1-10" aria-hidden="true" tabindex="-1"></a>:::</span>
-<span id="cb1-11"><a href="#cb1-11" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb1-12"><a href="#cb1-12" aria-hidden="true" tabindex="-1"></a><span class="fu">## Stream Extraction &amp; Conversion {#sec-preproc-extract}</span></span>
-<span id="cb1-13"><a href="#cb1-13" aria-hidden="true" tabindex="-1"></a>We use a custom Python script to extract the individual multimodal streams from the unified .xdf file, convert them into workable .csv files, and segment them based on the marker events timestamps.</span>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb1" data-shortcodes="false"><pre class="sourceCode markdown code-with-copy"><code class="sourceCode markdown"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="co">---</span></span>
+<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a><span class="an">format:</span></span>
+<span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a><span class="co">  html:</span></span>
+<span id="cb1-4"><a href="#cb1-4" aria-hidden="true" tabindex="-1"></a><span class="co">    number-sections: true</span></span>
+<span id="cb1-5"><a href="#cb1-5" aria-hidden="true" tabindex="-1"></a><span class="co">    number-offset: 1</span></span>
+<span id="cb1-6"><a href="#cb1-6" aria-hidden="true" tabindex="-1"></a><span class="co">    toc: true</span></span>
+<span id="cb1-7"><a href="#cb1-7" aria-hidden="true" tabindex="-1"></a><span class="co">    toc-depth: 3</span></span>
+<span id="cb1-8"><a href="#cb1-8" aria-hidden="true" tabindex="-1"></a><span class="co">---</span></span>
+<span id="cb1-9"><a href="#cb1-9" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-10"><a href="#cb1-10" aria-hidden="true" tabindex="-1"></a><span class="fu"># Preprocessing of Multimodal Data {#sec-preproc}</span></span>
+<span id="cb1-11"><a href="#cb1-11" aria-hidden="true" tabindex="-1"></a>Following multimodal data acquisition via the LabStreamingLayer (LSL), the resulting dataset for both participants consisted of (i) a single .xdf file containing all LSL-recorded data streams (time-marked events, video frame-index metadata, audio time-series, ECG, two EMG channels and respiration time-series) and (ii) two externally stored composite videos (each one containing three frame-synced videos from each camera trios). </span>
+<span id="cb1-12"><a href="#cb1-12" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-13"><a href="#cb1-13" aria-hidden="true" tabindex="-1"></a>This section details the pipeline we employed to transform this unified .xdf file recording and corresponding raw videos into structured data sets ready for further analyses. Specifically, we outline the processes of **(-@sec-preproc-extract)** extracting and converting each stream, **(-@sec-preproc-segment)** segmenting the streams based on common LSL timestamps, **(-@sec-preproc-clip)** clipping the raw videos, and **(-@sec-preproc-merge)** merging the clipped videos with the corresponding audios. A graphical representation of this preprocessing pipeline can be seen in Figure 2. </span>
 <span id="cb1-14"><a href="#cb1-14" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb1-15"><a href="#cb1-15" aria-hidden="true" tabindex="-1"></a>::: {.content-visible when-format="html"}</span>
-<span id="cb1-16"><a href="#cb1-16" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb1-17"><a href="#cb1-17" aria-hidden="true" tabindex="-1"></a><span class="co">[</span><span class="ot">Quarto Link with Script and Explanation: MML_XDF_Preprocessing.ipynb</span><span class="co">]</span></span>
-<span id="cb1-18"><a href="#cb1-18" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-15"><a href="#cb1-15" aria-hidden="true" tabindex="-1"></a>::: {#fig-preprocessing fig-scap="A graphical illustration of the preprocessing pipeline"}</span>
+<span id="cb1-16"><a href="#cb1-16" aria-hidden="true" tabindex="-1"></a><span class="al">![](../Assets/Figures/Fig_2_Piepeline.png)</span>{width=90%}</span>
+<span id="cb1-17"><a href="#cb1-17" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-18"><a href="#cb1-18" aria-hidden="true" tabindex="-1"></a>From the unitary XDF file (A), we extracted each stream and converted it into a workable .csv format (B). We then segmented each stream (C) based on the common LSL time stamps of the Marker Events (denoting relevant events during the experimental task), resulting in multiple time segments for each data stream (corresponding to the relevant experimental periods). The externally stored composite videos (each containing three frame-synced videos from each camera trio) were then clipped according to corresponding video frame numbers in the shared LSL time (D) and aligned to the corresponding (and now synchronized) audio recordings (E). The color-coding of the streams represents the different modalities (blue: video, red: audio, purple: physiology), differently shaded for P1 and P2. </span>
 <span id="cb1-19"><a href="#cb1-19" aria-hidden="true" tabindex="-1"></a>:::</span>
 <span id="cb1-20"><a href="#cb1-20" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb1-21"><a href="#cb1-21" aria-hidden="true" tabindex="-1"></a>Using the pyxdf library, the script loads and parses the .xdf files hierarchically at the meta-data level of each stream (which includes the stream’s name, type, nominal sampling rate, channel labels, and time stamps).</span>
-<span id="cb1-22"><a href="#cb1-22" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb1-23"><a href="#cb1-23" aria-hidden="true" tabindex="-1"></a>::: {.content-visible when-format="html"}</span>
-<span id="cb1-24"><a href="#cb1-24" aria-hidden="true" tabindex="-1"></a><span class="co">[</span><span class="ot">CODE: 2_PREPROCESSING/1_XDF_PROCESSING/MML_XDF_Preprocessing.ipynb#xdf-load</span><span class="co">]</span></span>
-<span id="cb1-25"><a href="#cb1-25" aria-hidden="true" tabindex="-1"></a><span class="co">[</span><span class="ot">CODE: 2_PREPROCESSING/1_XDF_PROCESSING/MML_XDF_Preprocessing.ipynb#xdf-stream-metadata</span><span class="co">]</span>.</span>
-<span id="cb1-26"><a href="#cb1-26" aria-hidden="true" tabindex="-1"></a>Because stream metadata data may vary across sessions depending on device configuration or recording order, we performed a naming standardization procedure according to the experiment-specific configuration (e.g., explicitly assigning streams to Participant 1 or Participant 2 and labeling physiological channels consistently) to ensure consistent referencing across streams. </span>
-<span id="cb1-27"><a href="#cb1-27" aria-hidden="true" tabindex="-1"></a><span class="co">[</span><span class="ot">CODE: 2_PREPROCESSING/1_XDF_PROCESSING/MML_XDF_Preprocessing.ipynb#xdf-load-rename</span><span class="co">]</span>.</span>
+<span id="cb1-21"><a href="#cb1-21" aria-hidden="true" tabindex="-1"></a><span class="fu">## Stream Extraction &amp; Conversion {#sec-preproc-extract}</span></span>
+<span id="cb1-22"><a href="#cb1-22" aria-hidden="true" tabindex="-1"></a>We use a custom Python script to extract the individual multimodal streams from the unified .xdf file, convert them into workable .csv files, and segment them based on the marker events timestamps.</span>
+<span id="cb1-23"><a href="#cb1-23" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-24"><a href="#cb1-24" aria-hidden="true" tabindex="-1"></a>::: {.content-visible when-format="html"}</span>
+<span id="cb1-25"><a href="#cb1-25" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-26"><a href="#cb1-26" aria-hidden="true" tabindex="-1"></a>::: {.callout-note collapse="false" appearance="simple" icon="false"}</span>
+<span id="cb1-27"><a href="#cb1-27" aria-hidden="true" tabindex="-1"></a><span class="fu">## Script for XDF processing</span></span>
 <span id="cb1-28"><a href="#cb1-28" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb1-29"><a href="#cb1-29" aria-hidden="true" tabindex="-1"></a>:::</span>
+<span id="cb1-29"><a href="#cb1-29" aria-hidden="true" tabindex="-1"></a><span class="co">[</span><span class="ot">View on GitHub</span><span class="co">](https://github.com/MultiMobLab/Mobile-Multimodal-Lab/blob/main/2_PREPROCESSING/1_XDF_PROCESSING/MML_XDF_Preprocessing.ipynb" filename="MML_XDF_Preprocessing.ipynb")</span> · <span class="co">[</span><span class="ot">Download</span><span class="co">](https://raw.githubusercontent.com/MultiMobLab/Mobile-Multimodal-Lab/main/2_PREPROCESSING/1_XDF_PROCESSING/MML_XDF_Preprocessing.ipynb" filename="MML_XDF_Preprocessing.ipynb")</span></span>
 <span id="cb1-30"><a href="#cb1-30" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb1-31"><a href="#cb1-31" aria-hidden="true" tabindex="-1"></a>Each stream is then extracted as  the raw time series together with their corresponding LSL timestamps, organized into a tabular structure and exported as a workable .csv file.  </span>
-<span id="cb1-32"><a href="#cb1-32" aria-hidden="true" tabindex="-1"></a>Audio streams were separately converted into standard .wav files using the <span class="in">`SciPy`</span> library at their declared sampling frequency (i.e., 16 kHz). An additional noise-reduction using the <span class="in">`noisereduce`</span> library <span class="co">[</span><span class="ot">@sainburgTimsainbNoisereduceV102019</span><span class="co">]</span> was also applied with a pre-defined stationary threshold of 1.5 to reduce background noise. </span>
-<span id="cb1-33"><a href="#cb1-33" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb1-34"><a href="#cb1-34" aria-hidden="true" tabindex="-1"></a>::: {.content-visible when-format="html"}</span>
-<span id="cb1-35"><a href="#cb1-35" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb1-36"><a href="#cb1-36" aria-hidden="true" tabindex="-1"></a><span class="co">[</span><span class="ot">CODE: 2_PREPROCESSING/1_XDF_PROCESSING/MML_XDF_Preprocessing.ipynb#xdf-denoise</span><span class="co">]</span>.</span>
-<span id="cb1-37"><a href="#cb1-37" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb1-38"><a href="#cb1-38" aria-hidden="true" tabindex="-1"></a>:::</span>
-<span id="cb1-39"><a href="#cb1-39" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb1-40"><a href="#cb1-40" aria-hidden="true" tabindex="-1"></a><span class="fu">## Stream Segmentation {#sec-preproc-segment}</span></span>
-<span id="cb1-41"><a href="#cb1-41" aria-hidden="true" tabindex="-1"></a>In the same script, we also perform a temporal segmentation of each .csv data stream using the shared LSL timestamps of the Event Marker stream, corresponding to our experimentally relevant time boundaries (i.e., start and end trial of each condition).</span>
-<span id="cb1-42"><a href="#cb1-42" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb1-43"><a href="#cb1-43" aria-hidden="true" tabindex="-1"></a>::: {.content-visible when-format="html"}</span>
-<span id="cb1-44"><a href="#cb1-44" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb1-45"><a href="#cb1-45" aria-hidden="true" tabindex="-1"></a><span class="co">[</span><span class="ot">CODE: 2_PREPROCESSING/1_XDF_PROCESSING/MML_XDF_Preprocessing.ipynb#xdf-seg-markers</span><span class="co">]</span>.</span>
+<span id="cb1-31"><a href="#cb1-31" aria-hidden="true" tabindex="-1"></a>:::</span>
+<span id="cb1-32"><a href="#cb1-32" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-33"><a href="#cb1-33" aria-hidden="true" tabindex="-1"></a>Using the pyxdf library, the script loads and parses the .xdf files hierarchically at the meta-data level of each stream.</span>
+<span id="cb1-34"><a href="#cb1-34" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-35"><a href="#cb1-35" aria-hidden="true" tabindex="-1"></a><span class="in">```{.python #xdf-load include-chunk="../2_PREPROCESSING/1_XDF_PROCESSING/MML_XDF_Preprocessing.ipynb" chunk="xdf-load"}</span></span>
+<span id="cb1-36"><a href="#cb1-36" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
+<span id="cb1-37"><a href="#cb1-37" aria-hidden="true" tabindex="-1"></a>The metadata include the stream’s name, type, nominal sampling rate, channel labels, and time stamps.</span>
+<span id="cb1-38"><a href="#cb1-38" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-39"><a href="#cb1-39" aria-hidden="true" tabindex="-1"></a><span class="in">```{.python #xdf-stream-metadata include-chunk="../2_PREPROCESSING/1_XDF_PROCESSING/MML_XDF_Preprocessing.ipynb" chunk="xdf-stream-metadata"}</span></span>
+<span id="cb1-40"><a href="#cb1-40" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
+<span id="cb1-41"><a href="#cb1-41" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-42"><a href="#cb1-42" aria-hidden="true" tabindex="-1"></a>Because stream metadata data may vary across sessions depending on device configuration or recording order, we performed a naming standardization procedure according to the experiment-specific configuration (e.g., explicitly assigning streams to Participant 1 or Participant 2 and labeling physiological channels consistently) to ensure consistent referencing across streams. </span>
+<span id="cb1-43"><a href="#cb1-43" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-44"><a href="#cb1-44" aria-hidden="true" tabindex="-1"></a><span class="in">```{.python #xdf-load-rename include-chunk="../2_PREPROCESSING/1_XDF_PROCESSING/MML_XDF_Preprocessing.ipynb" chunk="xdf-load-rename"}</span></span>
+<span id="cb1-45"><a href="#cb1-45" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
 <span id="cb1-46"><a href="#cb1-46" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb1-47"><a href="#cb1-47" aria-hidden="true" tabindex="-1"></a>:::</span>
 <span id="cb1-48"><a href="#cb1-48" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb1-49"><a href="#cb1-49" aria-hidden="true" tabindex="-1"></a>This is achieved by identifying the relevant start-end pairs based on a flexible, user-defined segmentation method using the shared LSL time (e.g., full-session segmentation, condition based segmentation, trial-level segmentation, custom defined timings). The final output of this preprocessing stage was hierarchically organized into folders structured by participant ID, session number and type of segmentation, allowing for organized multimodal post-processing. </span>
-<span id="cb1-50"><a href="#cb1-50" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb1-51"><a href="#cb1-51" aria-hidden="true" tabindex="-1"></a>::: {.content-visible when-format="html"}</span>
-<span id="cb1-52"><a href="#cb1-52" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb1-53"><a href="#cb1-53" aria-hidden="true" tabindex="-1"></a><span class="co">[</span><span class="ot">CODE: 2_PREPROCESSING/1_XDF_PROCESSING/MML_XDF_Preprocessing.ipynb#xdf-csv-export</span><span class="co">]</span>.</span>
-<span id="cb1-54"><a href="#cb1-54" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb1-55"><a href="#cb1-55" aria-hidden="true" tabindex="-1"></a>:::</span>
+<span id="cb1-49"><a href="#cb1-49" aria-hidden="true" tabindex="-1"></a>Each stream is then extracted as  the raw time series together with their corresponding LSL timestamps, organized into a tabular structure and exported as a workable .csv file.  </span>
+<span id="cb1-50"><a href="#cb1-50" aria-hidden="true" tabindex="-1"></a>Audio streams were separately converted into standard .wav files using the <span class="in">`SciPy`</span> library at their declared sampling frequency (i.e., 16 kHz). An additional noise-reduction using the <span class="in">`noisereduce`</span> library <span class="co">[</span><span class="ot">@sainburgTimsainbNoisereduceV102019</span><span class="co">]</span> was also applied with a pre-defined stationary threshold of 1.5 to reduce background noise. </span>
+<span id="cb1-51"><a href="#cb1-51" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-52"><a href="#cb1-52" aria-hidden="true" tabindex="-1"></a>::: {.content-visible when-format="html"}</span>
+<span id="cb1-53"><a href="#cb1-53" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-54"><a href="#cb1-54" aria-hidden="true" tabindex="-1"></a><span class="in">```{.python #xdf-denoise include-chunk="../2_PREPROCESSING/1_XDF_PROCESSING/MML_XDF_Preprocessing.ipynb" chunk="xdf-denoise"}</span></span>
+<span id="cb1-55"><a href="#cb1-55" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
 <span id="cb1-56"><a href="#cb1-56" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb1-57"><a href="#cb1-57" aria-hidden="true" tabindex="-1"></a><span class="fu">## Clipping Raw Videos {#sec-preproc-clip}</span></span>
-<span id="cb1-58"><a href="#cb1-58" aria-hidden="true" tabindex="-1"></a>To align the externally saved composite videos with the rest of the LSL streams, a custom Python script clips each composite video based on the corresponding frame indices that were sent to LSL during data collection and processed into workable.csv (@sec-preproc-clip)</span>
-<span id="cb1-59"><a href="#cb1-59" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb1-60"><a href="#cb1-60" aria-hidden="true" tabindex="-1"></a>::: {.content-visible when-format="html"}</span>
+<span id="cb1-57"><a href="#cb1-57" aria-hidden="true" tabindex="-1"></a>:::</span>
+<span id="cb1-58"><a href="#cb1-58" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-59"><a href="#cb1-59" aria-hidden="true" tabindex="-1"></a><span class="fu">## Stream Segmentation {#sec-preproc-segment}</span></span>
+<span id="cb1-60"><a href="#cb1-60" aria-hidden="true" tabindex="-1"></a>In the same script, we also perform a temporal segmentation of each .csv data stream using the shared LSL timestamps of the Event Marker stream, corresponding to our experimentally relevant time boundaries (i.e., start and end trial of each condition).</span>
 <span id="cb1-61"><a href="#cb1-61" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb1-62"><a href="#cb1-62" aria-hidden="true" tabindex="-1"></a><span class="co">[</span><span class="ot">Quarto Link with Script and Explanation MML_AudioVideo_Sync</span><span class="co">]</span> </span>
+<span id="cb1-62"><a href="#cb1-62" aria-hidden="true" tabindex="-1"></a>::: {.content-visible when-format="html"}</span>
 <span id="cb1-63"><a href="#cb1-63" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb1-64"><a href="#cb1-64" aria-hidden="true" tabindex="-1"></a>:::</span>
-<span id="cb1-65"><a href="#cb1-65" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb1-66"><a href="#cb1-66" aria-hidden="true" tabindex="-1"></a>Specifically, using the first and last frame indices from each LSL .csv file (step 2.2), the script trims the corresponding raw video using <span class="in">`OpenCV`</span> <span class="co">[</span><span class="ot">@bradskiOpenCVLibrary2000</span><span class="co">]</span> to that exact frame range. </span>
-<span id="cb1-67"><a href="#cb1-67" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb1-68"><a href="#cb1-68" aria-hidden="true" tabindex="-1"></a>::: {.content-visible when-format="html"}</span>
-<span id="cb1-69"><a href="#cb1-69" aria-hidden="true" tabindex="-1"></a><span class="co">[</span><span class="ot">CODE: 2_PREPROCESSING/2_AudioVideo_Sync/MML_AudioVideo_Sync.ipynb#video-lsl-frame-range</span><span class="co">]</span>.</span>
+<span id="cb1-64"><a href="#cb1-64" aria-hidden="true" tabindex="-1"></a><span class="in">```{.python #xdf-seg-markers include-chunk="../2_PREPROCESSING/1_XDF_PROCESSING/MML_XDF_Preprocessing.ipynb" chunk="xdf-seg-markers"}</span></span>
+<span id="cb1-65"><a href="#cb1-65" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
+<span id="cb1-66"><a href="#cb1-66" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-67"><a href="#cb1-67" aria-hidden="true" tabindex="-1"></a>:::</span>
+<span id="cb1-68"><a href="#cb1-68" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-69"><a href="#cb1-69" aria-hidden="true" tabindex="-1"></a>This is achieved by identifying the relevant start-end pairs based on a flexible, user-defined segmentation method using the shared LSL time (e.g., full-session segmentation, condition based segmentation, trial-level segmentation, custom defined timings). The final output of this preprocessing stage was hierarchically organized into folders structured by participant ID, session number and type of segmentation, allowing for organized multimodal post-processing. </span>
 <span id="cb1-70"><a href="#cb1-70" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb1-71"><a href="#cb1-71" aria-hidden="true" tabindex="-1"></a>:::</span>
+<span id="cb1-71"><a href="#cb1-71" aria-hidden="true" tabindex="-1"></a>::: {.content-visible when-format="html"}</span>
 <span id="cb1-72"><a href="#cb1-72" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb1-73"><a href="#cb1-73" aria-hidden="true" tabindex="-1"></a>Importantly, the output frame rate is calculated empirically from the LSL data (frame count divided by elapsed time) rather than taken from video metadata, since the latter may not reflect actual frame rate due to dropped frames or other irregularities during acquisition.</span>
-<span id="cb1-74"><a href="#cb1-74" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb1-75"><a href="#cb1-75" aria-hidden="true" tabindex="-1"></a>::: {.content-visible when-format="html"}</span>
-<span id="cb1-76"><a href="#cb1-76" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb1-77"><a href="#cb1-77" aria-hidden="true" tabindex="-1"></a><span class="co">[</span><span class="ot">CODE: 2_PREPROCESSING/2_AudioVideo_Sync/MML_AudioVideo_Sync.ipynb#video-cfr-plan</span><span class="co">]</span>.</span>
-<span id="cb1-78"><a href="#cb1-78" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb1-79"><a href="#cb1-79" aria-hidden="true" tabindex="-1"></a>:::</span>
+<span id="cb1-73"><a href="#cb1-73" aria-hidden="true" tabindex="-1"></a><span class="in">```{.python #xdf-csv-export include-chunk="../2_PREPROCESSING/1_XDF_PROCESSING/MML_XDF_Preprocessing.ipynb" chunk="xdf-csv-export"}</span></span>
+<span id="cb1-74"><a href="#cb1-74" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
+<span id="cb1-75"><a href="#cb1-75" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-76"><a href="#cb1-76" aria-hidden="true" tabindex="-1"></a>:::</span>
+<span id="cb1-77"><a href="#cb1-77" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-78"><a href="#cb1-78" aria-hidden="true" tabindex="-1"></a><span class="fu">## Clipping Raw Videos {#sec-preproc-clip}</span></span>
+<span id="cb1-79"><a href="#cb1-79" aria-hidden="true" tabindex="-1"></a>To align the externally saved composite videos with the rest of the LSL streams, a custom Python script clips each composite video based on the corresponding frame indices that were sent to LSL during data collection and processed into workable.csv (@sec-preproc-clip)</span>
 <span id="cb1-80"><a href="#cb1-80" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb1-81"><a href="#cb1-81" aria-hidden="true" tabindex="-1"></a><span class="fu">## Merging Clipped Videos with Audios {#sec-preproc-merge}</span></span>
-<span id="cb1-82"><a href="#cb1-82" aria-hidden="true" tabindex="-1"></a>To verify that trimmed video and audio are perfectly synchronized, the same script also allows the user to merge these video-audio pairs using <span class="in">`ffmpeg`</span>. The video stream is copied without re-encoding to preserve the original visual quality, while the audio stream is re-encoded as AAC, producing a single merged audio-video file in which the two modalities are temporally aligned according to the shared LSL timing.</span>
-<span id="cb1-83"><a href="#cb1-83" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb1-84"><a href="#cb1-84" aria-hidden="true" tabindex="-1"></a>::: {.content-visible when-format="html"}</span>
-<span id="cb1-85"><a href="#cb1-85" aria-hidden="true" tabindex="-1"></a><span class="co">[</span><span class="ot">CODE: 2_PREPROCESSING/2_AudioVideo_Sync/MML_AudioVideo_Sync.ipynb#av-ffmpeg-merge</span><span class="co">]</span>.</span>
-<span id="cb1-86"><a href="#cb1-86" aria-hidden="true" tabindex="-1"></a>(In case further debugging is needed due to audio-video de-synchronizations, the script includes an optional step in which the LSL timestamps and frame numbers (from the LSL .csv file) are overlaid onto each frame of the trimmed videos (which already contain a running frame counter created during recording with the  MML_Video3Cameras_LSL.py script). This allows the user to visually inspect any possible mismatch between the LSL timing/frames and the native video frames) </span>
-<span id="cb1-87"><a href="#cb1-87" aria-hidden="true" tabindex="-1"></a><span class="co">[</span><span class="ot">CODE: 2_PREPROCESSING/2_AudioVideo_Sync/MML_AudioVideo_Sync.ipynb#av-overlay-lsl</span><span class="co">]</span>.</span>
-<span id="cb1-88"><a href="#cb1-88" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb1-89"><a href="#cb1-89" aria-hidden="true" tabindex="-1"></a>:::</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button" data-in-quarto-modal=""><i class="bi"></i></button></div>
+<span id="cb1-81"><a href="#cb1-81" aria-hidden="true" tabindex="-1"></a>::: {.content-visible when-format="html"}</span>
+<span id="cb1-82"><a href="#cb1-82" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-83"><a href="#cb1-83" aria-hidden="true" tabindex="-1"></a>::: {.callout-note collapse="false" appearance="simple" icon="false"}</span>
+<span id="cb1-84"><a href="#cb1-84" aria-hidden="true" tabindex="-1"></a><span class="fu">## Script for Video processing</span></span>
+<span id="cb1-85"><a href="#cb1-85" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-86"><a href="#cb1-86" aria-hidden="true" tabindex="-1"></a><span class="co">[</span><span class="ot">View on GitHub</span><span class="co">](https://github.com/MultiMobLab/Mobile-Multimodal-Lab/blob/main/2_PREPROCESSING/2_AudioVideo_Sync/MML_VideoAudio_Sync.ipynb" filename="MML_VideoAudio_Sync.ipynb")</span> · <span class="co">[</span><span class="ot">Download</span><span class="co">](https://raw.githubusercontent.com/MultiMobLab/Mobile-Multimodal-Lab/main/2_PREPROCESSING/2_AudioVideo_Sync/MML_VideoAudio_Sync.ipynb" filename="MML_VideoAudio_Sync.ipynb")</span></span>
+<span id="cb1-87"><a href="#cb1-87" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-88"><a href="#cb1-88" aria-hidden="true" tabindex="-1"></a>:::</span>
+<span id="cb1-89"><a href="#cb1-89" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-90"><a href="#cb1-90" aria-hidden="true" tabindex="-1"></a>:::</span>
+<span id="cb1-91"><a href="#cb1-91" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-92"><a href="#cb1-92" aria-hidden="true" tabindex="-1"></a>Specifically, using the first and last frame indices from each LSL .csv file (step 2.2), the script trims the corresponding raw video using <span class="in">`OpenCV`</span> <span class="co">[</span><span class="ot">@bradskiOpenCVLibrary2000</span><span class="co">]</span> to that exact frame range. </span>
+<span id="cb1-93"><a href="#cb1-93" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-94"><a href="#cb1-94" aria-hidden="true" tabindex="-1"></a>::: {.content-visible when-format="html"}</span>
+<span id="cb1-95"><a href="#cb1-95" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-96"><a href="#cb1-96" aria-hidden="true" tabindex="-1"></a><span class="in">```{.python #video-lsl-frame-range include-chunk="../2_PREPROCESSING/2_AudioVideo_Sync/MML_VideoAudio_Sync.ipynb" chunk="video-lsl-frame-range"}</span></span>
+<span id="cb1-97"><a href="#cb1-97" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
+<span id="cb1-98"><a href="#cb1-98" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-99"><a href="#cb1-99" aria-hidden="true" tabindex="-1"></a>:::</span>
+<span id="cb1-100"><a href="#cb1-100" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-101"><a href="#cb1-101" aria-hidden="true" tabindex="-1"></a>Importantly, the output frame rate is calculated empirically from the LSL data (frame count divided by elapsed time) rather than taken from video metadata, since the latter may not reflect actual frame rate due to dropped frames or other irregularities during acquisition.</span>
+<span id="cb1-102"><a href="#cb1-102" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-103"><a href="#cb1-103" aria-hidden="true" tabindex="-1"></a>::: {.content-visible when-format="html"}</span>
+<span id="cb1-104"><a href="#cb1-104" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-105"><a href="#cb1-105" aria-hidden="true" tabindex="-1"></a><span class="in">```{.python #video-cfr-plan include-chunk="../2_PREPROCESSING/2_AudioVideo_Sync/MML_VideoAudio_Sync.ipynb" chunk="video-cfr-plan"}</span></span>
+<span id="cb1-106"><a href="#cb1-106" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
+<span id="cb1-107"><a href="#cb1-107" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-108"><a href="#cb1-108" aria-hidden="true" tabindex="-1"></a>:::</span>
+<span id="cb1-109"><a href="#cb1-109" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-110"><a href="#cb1-110" aria-hidden="true" tabindex="-1"></a><span class="fu">## Merging Clipped Videos with Audios {#sec-preproc-merge}</span></span>
+<span id="cb1-111"><a href="#cb1-111" aria-hidden="true" tabindex="-1"></a>To verify that trimmed video and audio are perfectly synchronized, the same script also allows the user to merge these video-audio pairs using <span class="in">`ffmpeg`</span>. The video stream is copied without re-encoding to preserve the original visual quality, while the audio stream is re-encoded as AAC, producing a single merged audio-video file in which the two modalities are temporally aligned according to the shared LSL timing.</span>
+<span id="cb1-112"><a href="#cb1-112" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-113"><a href="#cb1-113" aria-hidden="true" tabindex="-1"></a>::: {.content-visible when-format="html"}</span>
+<span id="cb1-114"><a href="#cb1-114" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-115"><a href="#cb1-115" aria-hidden="true" tabindex="-1"></a><span class="in">```{.python #av-ffmpeg-merge include-chunk="../2_PREPROCESSING/2_AudioVideo_Sync/MML_VideoAudio_Sync.ipynb" chunk="av-ffmpeg-merge"}</span></span>
+<span id="cb1-116"><a href="#cb1-116" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
+<span id="cb1-117"><a href="#cb1-117" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-118"><a href="#cb1-118" aria-hidden="true" tabindex="-1"></a>In case further debugging is needed due to audio-video de-synchronizations, the script includes an optional step in which the LSL timestamps and frame numbers (from the LSL .csv file) are overlaid onto each frame of the trimmed videos (which already contain a running frame counter created during recording with the  <span class="in">`MML_Video3Cameras_LSL.py`</span> script). This allows the user to visually inspect any possible mismatch between the LSL timing/frames and the native video frames</span>
+<span id="cb1-119"><a href="#cb1-119" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-120"><a href="#cb1-120" aria-hidden="true" tabindex="-1"></a><span class="in">```{.python #av-overlay-lsl include-chunk="../2_PREPROCESSING/2_AudioVideo_Sync/MML_VideoAudio_Sync.ipynb" chunk="av-overlay-lsl"}</span></span>
+<span id="cb1-121"><a href="#cb1-121" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
+<span id="cb1-122"><a href="#cb1-122" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-123"><a href="#cb1-123" aria-hidden="true" tabindex="-1"></a>:::</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button" data-in-quarto-modal=""><i class="bi"></i></button></div>
 </div></div></div></div></div>
 </div> <!-- /content -->
 

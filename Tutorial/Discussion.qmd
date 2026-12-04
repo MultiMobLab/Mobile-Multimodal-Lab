@@ -1,3 +1,9 @@
+---
+format:
+  html:
+    number-sections: false
+---
+
 # Discussion {#sec-discussion}
 The MMLab was developed to provide an accessible, low-cost, and open-source solution for capturing multimodal human behaviors in both lab-based and ecological environments. Rather than a single piece of software or hardware, the MMLab is a suite of freely available resources – comprising the present paper, an extended Quarto book, and an accompanying GitHub repository. Together, they function as an end-to-end blueprint for assembling a multimodal recording system, executing recording procedures, and processing and analyzing the resulting data streams. 
 
