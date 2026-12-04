@@ -93,3 +93,13 @@ execute:
   warning: false
   message: false
   cache: false                # cache outputs so re-renders are fast
+
+
+comments:
+    giscus:
+      repo: multimoblab/Mobile-Multimodal-Lab
+      category: General        # an existing Discussions category
+      mapping: pathname        # one discussion thread per page
+      reactions-enabled: true
+      input-position: bottom
+      theme: light

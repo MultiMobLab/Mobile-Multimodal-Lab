@@ -797,7 +797,36 @@ Kothe, Christian, Seyed Yahya Shirazi, Tristan Stenner, David Medine, Chadwick B
       }
     }
   });
-  </script><div class="modal fade" id="quarto-embedded-source-code-modal" tabindex="-1" aria-labelledby="quarto-embedded-source-code-modal-label" aria-hidden="true"><div class="modal-dialog modal-dialog-scrollable"><div class="modal-content"><div class="modal-header"><h5 class="modal-title" id="quarto-embedded-source-code-modal-label">Source Code</h5><button class="btn-close" data-bs-dismiss="modal"></button></div><div class="modal-body"><div class="">
+  </script>
+<input type="hidden" id="giscus-base-theme" value="light">
+<input type="hidden" id="giscus-alt-theme" value="light">
+<script>
+  function loadGiscus() {
+    // Function to get the theme based on body class
+    const getTheme = () => {
+      let baseTheme = document.getElementById('giscus-base-theme').value;
+      let altTheme = document.getElementById('giscus-alt-theme').value;
+      return document.body.classList.contains('quarto-dark') ? altTheme : baseTheme;
+    };
+    const script = document.createElement("script");
+    script.src = "https://giscus.app/client.js";
+    script.async = true;
+    script.dataset.repo = "multimoblab/Mobile-Multimodal-Lab";
+    script.dataset.repoId = "R_kgDOLL9WFg";
+    script.dataset.category = "General";
+    script.dataset.categoryId = "DIC_kwDOLL9WFs4DMpna";
+    script.dataset.mapping = "pathname";
+    script.dataset.reactionsEnabled = "1";
+    script.dataset.emitMetadata = "0";
+    script.dataset.inputPosition = "bottom";
+    script.dataset.theme = getTheme();
+    script.dataset.lang = "en";
+    script.crossOrigin = "anonymous";
+    // Append the script to the desired div instead of at the end of the body
+    document.getElementById("quarto-content").appendChild(script);
+  }
+  loadGiscus();
+</script><div class="modal fade" id="quarto-embedded-source-code-modal" tabindex="-1" aria-labelledby="quarto-embedded-source-code-modal-label" aria-hidden="true"><div class="modal-dialog modal-dialog-scrollable"><div class="modal-content"><div class="modal-header"><h5 class="modal-title" id="quarto-embedded-source-code-modal-label">Source Code</h5><button class="btn-close" data-bs-dismiss="modal"></button></div><div class="modal-body"><div class="">
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb1" data-shortcodes="false"><pre class="sourceCode markdown code-with-copy"><code class="sourceCode markdown"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="fu"># Methods Overview {#sec-method-overview .unnumbered}</span></span>
 <span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a>To illustrate each step of the MMLab, we grounded our guide in a proof-of-concept experiment in which two participants engaged in an interpersonal singing task while being simultaneously recorded across multiple 2D video streams (e.g., for 3D motion tracking), high-frequency microphones (e.g., for prosodic or semantic analyses) and wireless physiological sensors capturing electrocardiogram (ECG), electromyography (EMG) and respiration cycles. All these heterogeneous data streams were time-synchronized using the LabStreamingLayer system <span class="co">[</span><span class="ot">LSL, @kotheLabStreamingLayer2025</span><span class="co">]</span>, an open-source middleware that allows centralized data collection with sub-millisecond synchronization. Our toolkit further offers scripts to handle data integration and processing, and example analysis. This proof-of-concept experimental configuration is intended as the default setup that can be adapted to meet individual research needs and evolving technological capabilities. Other recording devices (e.g., EEG or eye-tracking) can easily be incorporated into the pipeline, provided they are compatible with the LSL.</span>
 <span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a></span>
