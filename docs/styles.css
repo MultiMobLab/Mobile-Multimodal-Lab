@@ -3,3 +3,8 @@
 .center {
   text-align: center;
 }
+
+main p, main li {
+  text-align: justify;
+  hyphens: auto;
+}

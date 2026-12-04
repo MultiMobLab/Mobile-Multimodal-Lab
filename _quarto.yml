@@ -2,6 +2,8 @@ project:
   type: website
   output-dir: docs
 
+lang: en
+
 filters:
   - include-code-files
   - chunk-include.lua
@@ -85,6 +87,7 @@ format:
     code-fold: false          # code visible but collapsible by default
     code-tools: true         # copy button, show/hide all
     code-link: true
+    code-overflow: wrap
 
 # Default execution: run and show code in HTML
 execute:
