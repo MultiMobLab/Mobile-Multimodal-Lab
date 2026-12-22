@@ -2,7 +2,7 @@
 
 ::: {.content-hidden when-format="html"}
 
-As the primary goal of this paper is to provide a practical manual for building and operating the MMLab, the results of our analyses are outside the present scope. Interested readers are encouraged to visit the Results chapter of our [online MMLab Quarto manual](https://multimoblab.github.io/Mobile-Multimodal-Lab/) for a detailed account of the experimental findings. 
+As the primary goal of this paper is to provide a practical manual for building and operating the MMLab, the results of our analyses are outside the present scope. Interested readers are encouraged to visit the Results chapter of our [online manual](https://multimoblab.github.io/Mobile-Multimodal-Lab/) for a detailed account of the experimental findings. 
 
 :::
 

@@ -1,5 +1,5 @@
-# Acknowledgmenets {.unnumbered}
+# Acknowledgements {.unnumbered}
 
-# AI statement {.unnumbered}
+# AI disclosure {.unnumbered}
 
 # CReDiT author statement {.unnumbered}

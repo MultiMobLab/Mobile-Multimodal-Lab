@@ -11,7 +11,7 @@ book:
     - Method-labsetup.qmd
     - Method-preprocessing.qmd
     - Method-processing.qmd
-    - Analysis.qmd
+    - Analyses.qmd
     - Results.qmd
     - Discussion.qmd
     - Outro.qmd
